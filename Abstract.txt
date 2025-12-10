@@ -1,0 +1,7 @@
+/********************************************************************************/
+/** BLDC: Motor Drive with Sensorless FOC for the QBL4208-61-04-013 motor      **/
+/********************************************************************************/
+/** Use the RefSpeed received via LIN as reference speed for the BLDC Motor.   **/
+/** It is suggested to send speed commands with a separate board running       **/
+/** with the "LIN Master" example.                                             **/
+/********************************************************************************/

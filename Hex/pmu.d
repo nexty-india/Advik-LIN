@@ -1,0 +1,16 @@
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\pmu.c
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\pmu.h
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\pmu.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\pmu.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\pmu.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\pmu.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\pmu.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\wdt1.h
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\cmsis_misra.h
+.\hex\pmu.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\pmu.o: RTE\Device\TLE9877QXA40\pmu_defines.h
+.\hex\pmu.o: .\RTE\_TLE9879_EvalKit\RTE_Components.h

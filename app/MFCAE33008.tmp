@@ -1,0 +1,620 @@
+/*
+***********************************************************************************************************************
+*
+* Copyright (c) 2015, Infineon Technologies AG
+* All rights reserved.
+*
+* Redistribution and use in source and binary forms, with or without modification,are permitted provided that the
+* following conditions are met:
+*
+*   Redistributions of source code must retain the above copyright notice, this list of conditions and the  following
+*   disclaimer.
+*
+*   Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+*   following disclaimer in the documentation and/or other materials provided with the distribution.
+*
+*   Neither the name of the copyright holders nor the names of its contributors may be used to endorse or promote
+*   products derived from this software without specific prior written permission.
+*
+* THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+* INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+* DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE  FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+* SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+* SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
+* WHETHER IN CONTRACT, STRICT LIABILITY,OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT  OF THE
+* USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+*
+**********************************************************************************************************************/
+
+/*******************************************************************************
+**                             Author(s) Identity                             **
+********************************************************************************
+** Initials     Name                                                          **
+** ---------------------------------------------------------------------------**
+** DM           Daniel Mysliwitz                                              **
+** BG           Blandine Guillot                                              **
+*******************************************************************************/
+
+/*******************************************************************************
+**                          Revision Control History                          **
+********************************************************************************
+** V3.8.7: 2016-11-11, DM:   SVM update                                       **
+** V4.0.0: 2020-04-15, BG:   Updated revision history                         **
+** V4.0.1: 2020-07-21, BG:   EP-439: Formatted .h/.c files                    **
+*******************************************************************************/
+
+/*******************************************************************************
+**                                  Abstract                                  **
+********************************************************************************
+** BLDC: Motor Drive with Sensorless FOC for the QBL4208-61-04-013 motor      **
+********************************************************************************
+** Use the RefSpeed received via LIN as reference speed for the BLDC Motor.   **
+** It is suggested to send speed commands with a separate board running       **
+** with the "LIN Master" example.                                             **
+*******************************************************************************/
+
+#include "tle_device.h"
+#include <int.h>
+#include "linmain.h"
+#include "genLinConfig.h"
+#include "lin_driver_api.h"
+#include "Mat.h"
+#include "Emo_RAM.h"
+#include "Emo.h"
+#include "Diagnostics.h"
+#include "main.h"
+#include <math.h>
+/*******************************************************************************
+**                      Private Macro Definitions                             **
+*******************************************************************************/
+uint8 ucMain_iTime5ms;
+uint8 ucMain_iTime50ms;
+uint8 ucMain_iTime100ms;
+uint8 ucMain_iTime20s;
+uint8 ucMain_iTime1s;
+uint16 ucMain_iTime5s;
+
+bool PWM_md_set_Flg = 1;
+bool lowSideHysterFlag = 0;
+bool highSideHysterFlag = 0;
+bool OffSideHysterFlag = 0;
+
+uint16 EWP_Target_Value_Perc;
+uint8 set_speed_pcnt =0U;
+uint8_t EWP_Actual_Value_Perc;
+
+
+
+uint32_t get_SpeedRPM,set_SpeedRPM;
+uint16 final_currCount = 0U;
+uint16 estimated_currCount = 0U;
+uint8 duty_percent = 0U;
+uint16_t dutyIC_Counter= 0U;
+int rms_A;
+uint8 diagnosIndx =0U;
+float Flow_LPM;
+uint16_t estimatedDryRunCurr = 0U;
+uint8_t speedInfoPercent = 0U;
+
+uint8 Pump_State;
+uint8 MotorState_SM;
+uint32_t FS_period_us;
+
+volatile uint8 ucMain_iTime1ms;
+
+extern int PhaseA_Curr_buf[100];
+extern error_t Error_flag_t;
+
+
+extern LIN_frame_t LIN_frame;
+
+extern uint16 input_PWM_Per,capDC;
+
+
+
+extern bool rd_LIN_signal_flag;
+extern bool rd_PWM_signal_flag;
+
+void (*fPtr_Diagnostic[6])(void);
+void (*fPtr_stateMachine[3])(void);
+
+
+void (*fPtr_Diagnostic[6])(void) = \
+  {
+    &vMain_iCheckInternal_Temperature,
+    &vMain_iCheckBattery,
+    &vCheck_blocking,
+    &vCheck_DryRun,
+    &vCheck_DriverFault,
+    &vDiagnostic_out
+  };
+
+
+void (*fPtr_stateMachine[3])(void) = \
+  {
+    &vMainRun,
+    &vMainStandby,
+    &vMainDerate
+  };
+
+
+
+
+/*******************************************************************************
+**                      Private Variable Definitions                          **
+*******************************************************************************/
+
+
+
+/*******************************************************************************
+**                      Private Constant Definitions                          **
+*******************************************************************************/
+
+/*******************************************************************************
+**                      Global Function Definitions                           **
+*******************************************************************************/
+
+
+
+
+
+/*******************************************************************************
+**                      Private Function Definitions                          **
+*******************************************************************************/
+void vMainRun(void)
+{
+  Main_lStartMotor();
+  if(Error_flag_t.Supply_error || Error_flag_t.OverTemp_error  || Error_flag_t.OverCurr_error)
+  {
+    Emo_setspeedreferenz(set_SpeedRPM - 500);
+  }
+  else
+  {
+    Emo_setspeedreferenz(set_SpeedRPM);
+  }
+  
+}
+
+void vMainStandby(void)
+{
+  Main_lStopMotor();
+}
+
+void vMainDerate(void)
+{
+  Emo_setspeedreferenz(DERATE_RPM);
+}
+
+
+void vMain_Shutdown(void)
+{
+  Main_lStopMotor();
+}
+
+void vMain_PumpActiveMode(void)
+{
+  /* 1ms Time Base */
+  if(ucMain_iTime1ms==1)
+  {
+    dutyIC_Counter++;
+    if(dutyIC_Counter >= 1000)
+    {
+      duty_percent = 0;
+    }
+    
+    StatusOut();
+    ucMain_iTime1ms=0;
+    ucMain_iTime5ms++;	
+    
+    if (l_flg_tst_RefSpeed())
+    {
+      if(l_u16_rd_Req_MODE())
+      {
+        l_flg_clr_RefSpeed();
+        setMotorState(STANDBY_STATE);
+        setPumpState(PUMP_BOOTLOADER_MODE);
+        Main_lStopMotor();
+        l_u16_wr_StatusFrame(1,1,1,      23,4,5,      1,0);
+        rd_PWM_signal_flag = 0;
+      }
+      /* get the RefSpeed sent via LIN */
+      /*
+      l_flg_clr_RefSpeed();
+      PWM_md_set_Flg = 0;
+        setPumpState(PUMP_BOOTLOADER_MODE);
+      EWP_Target_Value_Perc = l_u16_rd_RefSpeed();
+      LIN_frame.Lin_target_Spd_pcnt = EWP_Target_Value_Perc;
+      LIN_frame.Lin_Act_Spd_pcnt = EWP_Actual_Value_Perc;
+      LIN_frame.Lin_wakeup = true;
+      
+      EWP_Actual_Value_Perc  = (Emo_Ctrl.ActSpeed*100/MAX_RPM);
+      
+      EWP_Actual_Value_Perc  = EWP_Actual_Value_Perc/LIN_CMD_RAW_FACTOR;
+      if(EWP_Actual_Value_Perc >= 254)
+      {
+      EWP_Actual_Value_Perc = 254;
+      LIN_frame.Lin_Act_Spd_pcnt = EWP_Actual_Value_Perc;
+    }
+      
+      
+      l_u16_wr_StatusFrame(LIN_frame.Lin_target_Spd_pcnt,LIN_frame.Lin_Act_Spd_pcnt,LIN_frame.Lin_supply_Volt,
+      LIN_frame.Lin_IC_Temp,LIN_frame.Lin_Curr,ucMain_LIN_motor_status_DB5,
+      ucMain_LIN_motor_status_DB6,ucMain_LIN_motor_status_DB7);
+      
+      
+      set_speed_pcnt = EWP_Target_Value_Perc* LIN_CMD_RAW_FACTOR;
+      set_SpeedRPM = ((MAX_RPM*set_speed_pcnt)/100);
+      if((set_speed_pcnt <= 18) && (set_speed_pcnt > 13))
+      {
+      set_SpeedRPM = MIN_RPM;
+      if(Emo_Status.MotorState != EMO_MOTOR_STATE_RUN)
+      Main_lStartMotor();
+    }
+      else if((set_speed_pcnt <= 13) && (set_speed_pcnt > 10))
+      {
+      Main_lStopMotor();
+      LIN_frame.Lin_wakeup = false;
+    }
+      else if((set_speed_pcnt <= 10) || (set_speed_pcnt > 85))
+      {
+      set_SpeedRPM = MAX_RPM;
+      if(Emo_Status.MotorState != EMO_MOTOR_STATE_RUN)
+      Main_lStartMotor();
+    }
+      else
+      {
+      if(Emo_Status.MotorState != EMO_MOTOR_STATE_RUN)
+      Main_lStartMotor();
+    }
+      Emo_setspeedreferenz(set_SpeedRPM);
+      */
+      
+    }
+  }
+  
+  
+  /* 5ms Time Base */
+  if(ucMain_iTime5ms>=5)
+  {
+    
+    ucMain_iTime5ms=0;
+    ucMain_iTime50ms++;
+    ucMain_iTime100ms++;
+    vMain_iCheckCurrent();
+    get_SpeedRPM = Emo_GetSpeed();
+  }
+  
+  /* 50ms Time Base */
+  if(ucMain_iTime50ms>=10)
+  {
+    ucMain_iTime50ms=0;
+    ucMain_iTime1s++;
+    
+    rms_A = calculate_rms(PhaseA_Curr_buf, 100);
+    final_currCount = rms_A + 1656;
+    
+    //	if(duty_percent > 7 || Error_flag_t.Driver_fault || Error_flag_t.DryRun_error || Error_flag_t.OverTemp_error || \
+    //		Error_flag_t.OverCurr_error || Error_flag_t.OverVolt_error || Error_flag_t.Supply_error ||  Error_flag_t.UnderVolt_error)
+    {
+      for(diagnosIndx =0;diagnosIndx <6; diagnosIndx++ )
+        fPtr_Diagnostic[diagnosIndx]();
+    }
+    setGlitchTimer_LINorPWM_set(0);
+  }
+  
+  if(ucMain_iTime100ms >= 90)
+  {
+    speedInfoPercent = (get_SpeedRPM-725)/47.5;
+    ucMain_iTime100ms = 0;
+    
+    if((input_PWM_Per < 40500) && (input_PWM_Per > 39000 ))
+    {			 
+      dutyIC_Counter = 0;
+      duty_percent = (capDC*100/input_PWM_Per - 1);
+    }
+    
+    if(PWM_md_set_Flg && (!Error_flag_t.DryRun_error) && (!Error_flag_t.Stall_error) && (!Error_flag_t.OverCurr_error) && (!Error_flag_t.Driver_fault))
+    {
+      if((duty_percent >= 15) && (duty_percent < 90))
+      {
+        lowSideHysterFlag = 1;
+        if(highSideHysterFlag)
+        {
+          if(duty_percent <= 87)
+          {
+            highSideHysterFlag = 0;
+            set_SpeedRPM =(475*duty_percent+7250)/10; //for 15-90%
+          }
+        }
+        else
+        {
+          
+          //set_SpeedRPM =47.5*duty_percent+487.5;  //for 10-95%
+          //set_SpeedRPM =47.5*duty_percent+725; //for 15-90%
+          set_SpeedRPM =(475*duty_percent+7250)/10; //for 15-90%
+          //set_SpeedRPM = ((MAX_RPM*duty_percent)/100);
+          //fPtr_stateMachine[RUN_STATE]();
+          setMotorState(RUN_STATE);;
+        }
+      }
+      else if(duty_percent >= 90)
+      {
+        lowSideHysterFlag = 1;
+        highSideHysterFlag = 1;
+        set_SpeedRPM = MAX_RPM;
+        setMotorState(RUN_STATE);;
+      }
+      else if(duty_percent < 15)
+      {
+        if((duty_percent >= 7) && (duty_percent < 15))
+        {
+          if(lowSideHysterFlag)			
+          {
+            set_SpeedRPM = MIN_RPM;
+            setMotorState(RUN_STATE);;
+          }
+          else
+          {
+            if(duty_percent > 12)
+            {
+              set_SpeedRPM = MIN_RPM;
+              setMotorState(RUN_STATE);;
+            }								
+          }
+          if((OffSideHysterFlag == 1) && (duty_percent >= 7))
+          {
+            OffSideHysterFlag = 0;
+            set_SpeedRPM = 0;//MIN_RPM;
+            setMotorState(STANDBY_STATE);
+          }
+        }
+        if((duty_percent < 7) && (duty_percent > 3))
+        {
+          if(lowSideHysterFlag)
+          {
+            lowSideHysterFlag = 0;
+            set_SpeedRPM = 0;//MIN_RPM;
+            setMotorState(STANDBY_STATE);
+          }
+        }
+        
+        if(duty_percent <= 3 )
+        {
+          OffSideHysterFlag = 1;
+          set_SpeedRPM = MAX_RPM;
+          setMotorState(RUN_STATE);;
+        }
+      }
+      
+      /*
+      if(duty_percent <= 3)
+      {
+      OffSideHysterFlag = 1;
+      set_SpeedRPM = MAX_RPM;
+      //fPtr_stateMachine[RUN_STATE]();
+      setMotorState(RUN_STATE);;
+    }
+      else if(duty_percent < 7)
+      {				
+      if(!OffSideHysterFlag)
+      {
+      //fPtr_stateMachine[1]();
+      setMotorState(STANDBY_STATE);
+      lowSideHysterFlag = 1;
+    }
+    }        
+      else if(duty_percent <= 15)
+      {
+      if(lowSideHysterFlag)
+      {
+      if(duty_percent >= 12)
+      {
+      OffSideHysterFlag = 0;
+      set_SpeedRPM = MIN_RPM;
+      //fPtr_stateMachine[RUN_STATE]();
+      setMotorState(RUN_STATE);;
+    }
+      else
+      {
+      //fPtr_stateMachine[1]();
+      setMotorState(STANDBY_STATE);
+    }
+    }
+      else if(duty_percent >= 12)
+      {
+      set_SpeedRPM = MIN_RPM;
+      //fPtr_stateMachine[RUN_STATE]();
+      setMotorState(RUN_STATE);;
+    } 
+    } 
+      else if(duty_percent > 15)
+      {
+      //set_SpeedRPM =47.5*duty_percent+487.5;  //for 10-95%
+      set_SpeedRPM =47.5*duty_percent+725; //for 10-90%
+      //set_SpeedRPM = ((MAX_RPM*duty_percent)/100);
+      
+      lowSideHysterFlag = 0;
+      if(duty_percent > 90)
+      {
+      set_SpeedRPM = MAX_RPM;
+      //fPtr_stateMachine[RUN_STATE]();
+      setMotorState(RUN_STATE);;
+    }
+      else if(duty_percent <= 90)
+      {
+      //fPtr_stateMachine[RUN_STATE]();
+      setMotorState(RUN_STATE);;
+    }
+    } 
+      
+      
+      if(OffSideHysterFlag &&  (duty_percent >= 7 && duty_percent < 12))
+      {
+      OffSideHysterFlag = 0;
+      setMotorState(STANDBY_STATE);
+    }
+      
+      
+      
+      */
+      
+    }
+    estimated_currCount = 0.144*set_SpeedRPM+1600.3;
+    estimatedDryRunCurr = 0.0176*set_SpeedRPM+1685.7;
+  }
+  
+  /* 1s Time Base */
+  if(ucMain_iTime1s>=20)
+  {	
+    fPtr_stateMachine[getMotorState()]();
+    ucMain_iTime1s=0;
+    ucMain_iTime20s++;
+    
+    
+    if (getFSensePeriod_us() != 0) {
+      Flow_LPM = 200000 / getFSensePeriod_us();
+    } else {
+      // Handle the division by zero error         
+    }
+    
+    if(rd_LIN_signal_flag)
+    {
+      ucMain_iTime5s++;
+      if(ucMain_iTime5s > 5)
+      {
+        ucMain_iTime5s = 0;
+        rd_LIN_signal_flag = 0;
+        rd_PWM_signal_flag = 1;
+      }
+    }
+  }
+  
+  /* 		
+  // 5s Time Base 
+  if(ucMain_iTime5s>=5)
+  {
+  ucMain_iTime5s=0;
+  Emo_setspeedreferenz(1100);
+}
+  
+  // 20s Time Base 
+  if(ucMain_iTime20s>=20)
+  {
+  ucMain_iTime20s=0;
+  ucMain_iTime2Min++;
+  vMain_iTryRun20s();
+}
+  
+  // 2min Time Base 
+  if(ucMain_iTime2Min>=6)
+  {
+  ucMain_iTime2Min=0;
+  vMain_iTryRun2min();
+}	
+  */
+}
+
+
+void vMain_BootloaderMode(void)
+{
+  PORT_ChangePin(1, PORT_ACTION_CLEAR);		
+  if (l_flg_tst_RefSpeed())
+  {
+    if(l_u16_rd_Req_MODE())
+    {
+      l_flg_clr_RefSpeed();
+      ucMain_iTime5s = 0;
+      setMotorState(STANDBY_STATE);
+        setPumpState(PUMP_BOOTLOADER_MODE);
+      Main_lStopMotor();
+      l_u16_wr_StatusFrame(1,1,1,23,4,5,1,0);
+    }
+  }
+  
+  if(ucMain_iTime1ms)
+  {
+    ucMain_iTime1ms = 0;
+    if(rd_LIN_signal_flag)
+    {
+      ucMain_iTime5s++;
+      if(ucMain_iTime5s > 5000)
+      {
+        ucMain_iTime5s = 0;
+        rd_LIN_signal_flag = 0;
+        rd_PWM_signal_flag = 1;
+        setMotorState(RUN_STATE);;
+        setPumpState(PUMP_ACTIVE_MODE);
+      }
+    }
+  }			
+  
+}
+
+void Main_lStartMotor(void)
+{
+  uint32 Error;
+  Error = EMO_ERROR_NONE;
+  
+  if(Error == EMO_ERROR_NONE)
+  {
+    Error = Emo_StartMotor((uint32)1u);
+  }
+  
+  if (Error == EMO_ERROR_NONE)
+  {
+  }
+  else /* Error */
+  {
+  }
+}
+
+
+void Main_lStopMotor(void)
+{
+  uint32 Error;
+  Error = Emo_StopMotor();
+  
+  if (Error != EMO_ERROR_NONE)
+  {
+    
+  }
+}
+
+int calculate_rms(int buffer[], int buffer_size) {
+  float sum = 0.0f;
+  int local_i;
+  for (local_i = 0; local_i < buffer_size; local_i++) {
+    sum += (buffer[local_i]* buffer[local_i]);
+  }
+  return sqrt(sum / buffer_size);
+}
+
+uint8_t getPumpState(void)
+{
+  return Pump_State;
+}
+
+void setPumpState(uint8_t pumpstate)
+{
+  Pump_State = pumpstate;
+}
+
+uint8_t getMotorState(void)
+{
+  return MotorState_SM;
+}
+
+void setMotorState(uint8_t motorstate)
+{
+  MotorState_SM = motorstate;
+}
+
+void setFSensePeriod_us(uint32 flowSensePrdUsec)
+{
+  FS_period_us = flowSensePrdUsec;
+}
+
+uint32 getFSensePeriod_us(void)
+{
+  return FS_period_us;
+}

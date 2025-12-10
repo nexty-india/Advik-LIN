@@ -1,0 +1,14 @@
+.\hex\bootrom.o: RTE\Device\TLE9877QXA40\bootrom.c
+.\hex\bootrom.o: RTE\Device\TLE9877QXA40\bootrom.h
+.\hex\bootrom.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\bootrom.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\bootrom.o: .\RTE\_TLE9879_EvalKit\RTE_Components.h
+.\hex\bootrom.o: RTE\Device\TLE9877QXA40\wdt1.h
+.\hex\bootrom.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\bootrom.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\bootrom.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\bootrom.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\bootrom.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\bootrom.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\bootrom.o: RTE\Device\TLE9877QXA40\cmsis_misra.h
+.\hex\bootrom.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h

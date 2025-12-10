@@ -1,0 +1,11 @@
+.\hex\wdt1.o: RTE\Device\TLE9877QXA40\wdt1.c
+.\hex\wdt1.o: RTE\Device\TLE9877QXA40\wdt1.h
+.\hex\wdt1.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\wdt1.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\wdt1.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\wdt1.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\wdt1.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\wdt1.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\wdt1.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\wdt1.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\wdt1.o: RTE\Device\TLE9877QXA40\scu_defines.h

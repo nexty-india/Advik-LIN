@@ -1,0 +1,310 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.35.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: Ajju R, xyz, LIC=MPPLD-8WC5J-63TMB-2UTFZ-D3ATZ-U9MW0
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.35.0.2
+Toolchain Path:  D:\Installation\Keil_535\Core\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.35.0.2
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      Segger\JL2CM3.dll V2.99.40.0
+Dialog DLL:      TCM.DLL V1.53.0.0
+ 
+<h2>Project:</h2>
+D:\Rohit_Project\ADVIK\Firmware\TLE9877\Advik_HW_design\LIN\Advik_100W_v5.1_6400RPM_LIN_mapping_CWP_BWP\BLDC_Sensorless_FOC_LIN.uvprojx
+Project File Date:  07/09/2024
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Installation\Keil_535\Core\ARM\ARMCC\Bin'
+Rebuild target 'TLE9879_EvalKit'
+compiling Emo_cfg.c...
+compiling linmain.c...
+compiling irq_handler.c...
+app\irq_handler.c(93): warning:  #188-D: enumerated type mixed with another type
+  volatile bool pwmCap_flag =0;
+app\irq_handler.c(165): warning:  #188-D: enumerated type mixed with another type
+    ucMain_iTime1ms=1U;
+app\irq_handler.c(172): warning:  #188-D: enumerated type mixed with another type
+  bool rd_LIN_signal_flag =1;
+app\irq_handler.c(173): warning:  #188-D: enumerated type mixed with another type
+  bool rd_PWM_signal_flag =0;
+app\irq_handler.c(264): warning:  #188-D: enumerated type mixed with another type
+      edge_detected = SET;
+app\irq_handler.c(171): warning:  #177-D: variable "bDC_Per"  was declared but never referenced
+  static uint8 bDC_Per;
+app\irq_handler.c: 6 warnings, 0 errors
+compiling Main.c...
+app\Main.c(85): warning:  #188-D: enumerated type mixed with another type
+  bool phase_open = 0;
+app\Main.c(280): warning:  #550-D: variable "NVM_Error"  was set but never used
+  int NVM_Error;
+app\Main.c: 2 warnings, 0 errors
+compiling Diagnostics.c...
+app\Diagnostics.c(60): warning:  #188-D: enumerated type mixed with another type
+  bool errorFlag = 0;
+app\Diagnostics.c(76): warning:  #188-D: enumerated type mixed with another type
+  volatile bool Derating_flag_start=0;
+app\Diagnostics.c(262): warning:  #188-D: enumerated type mixed with another type
+  				Derating_flag_start = 1;
+app\Diagnostics.c(272): warning:  #188-D: enumerated type mixed with another type
+  				Derating_flag_start = 0;
+app\Diagnostics.c(551): warning:  #188-D: enumerated type mixed with another type
+  							PUMP_OFF_flag = 1;
+app\Diagnostics.c(489): warning:  #177-D: variable "blockCounter_3Sec"  was declared but never referenced
+  			static  uint16_t blockCounter_3Sec = 0;
+app\Diagnostics.c(927): warning:  #550-D: variable "NVM_Error"  was set but never used
+  	int NVM_Error;
+app\Diagnostics.c: 7 warnings, 0 errors
+compiling StateMachine.c...
+app\StateMachine.c(83): warning:  #188-D: enumerated type mixed with another type
+  bool neverComeFlag = 0;
+app\StateMachine.c(84): warning:  #188-D: enumerated type mixed with another type
+  bool PWM_md_set_Flg = 1;
+app\StateMachine.c(85): warning:  #188-D: enumerated type mixed with another type
+  bool lowSideHysterFlag = 0;
+app\StateMachine.c(86): warning:  #188-D: enumerated type mixed with another type
+  bool highSideHysterFlag = 0;
+app\StateMachine.c(87): warning:  #188-D: enumerated type mixed with another type
+  bool OffSideHysterFlag = 0;
+app\StateMachine.c(125): warning:  #188-D: enumerated type mixed with another type
+  bool LIN_startFlag =1;
+app\StateMachine.c(131): warning:  #188-D: enumerated type mixed with another type
+  bool emergnecy_run_flag = 0;
+app\StateMachine.c(298): warning:  #188-D: enumerated type mixed with another type
+      ucMain_iTime1ms=0;
+app\StateMachine.c(310): warning:  #188-D: enumerated type mixed with another type
+          set_rdPWM_signalStatus(RESET);
+app\StateMachine.c(314): warning:  #188-D: enumerated type mixed with another type
+  				PWM_md_set_Flg = 1;
+app\StateMachine.c(327): warning:  #188-D: enumerated type mixed with another type
+  				emergnecy_run_flag = 0;
+app\StateMachine.c(350): warning:  #188-D: enumerated type mixed with another type
+  				blockingLowerDutyFlag  =1;
+app\StateMachine.c(375): warning:  #223-D: function "findMax" declared implicitly
+  				findMax(PhaseA_Curr_buf,100);
+app\StateMachine.c(376): warning:  #188-D: enumerated type mixed with another type
+  				read_flag = 0;
+app\StateMachine.c(383): warning:  #188-D: enumerated type mixed with another type
+  			blockingLowerDutyFlag = 0;
+app\StateMachine.c(456): warning:  #188-D: enumerated type mixed with another type
+  					emergnecy_run_flag = 1;
+app\StateMachine.c(611): warning:  #188-D: enumerated type mixed with another type
+      ucMain_iTime1ms = 0;
+app\StateMachine.c(589): warning:  #177-D: variable "NVM_Error"  was declared but never referenced
+  	uint8 NVM_Error;
+app\StateMachine.c(590): warning:  #177-D: variable "bootmodearray"  was declared but never referenced
+  	uint8 bootmodearray[5] = {0,0,0,0,1};
+app\StateMachine.c(811): warning:  #188-D: enumerated type mixed with another type
+  							lowSideHysterFlag = SET;
+app\StateMachine.c(830): warning:  #188-D: enumerated type mixed with another type
+  					OffSideHysterFlag = SET;
+app\StateMachine.c(838): warning:  #188-D: enumerated type mixed with another type
+  					lowSideHysterFlag = 1;
+app\StateMachine.c(839): warning:  #188-D: enumerated type mixed with another type
+  					highSideHysterFlag = 1;
+app\StateMachine.c(846): warning:  #188-D: enumerated type mixed with another type
+  					lowSideHysterFlag = 1;
+app\StateMachine.c(847): warning:  #188-D: enumerated type mixed with another type
+  					highSideHysterFlag = 1;
+app\StateMachine.c(1049): warning:  #550-D: variable "test2"  was set but never used
+  		sint32 temp,test2;
+app\StateMachine.c: 26 warnings, 0 errors
+compiling Emo.c...
+compiling genLinConfig.c...
+compiling Emo_speed_api.c...
+compiling lin_driver_api.c...
+compiling Table.c...
+compiling lin_main.c...
+compiling Emo_RAM.c...
+emo\Emo_RAM.c(88): warning:  #188-D: enumerated type mixed with another type
+  bool read_flag = 0;
+emo\Emo_RAM.c(98): warning:  #188-D: enumerated type mixed with another type
+  				read_flag = 1;
+emo\Emo_RAM.c: 2 warnings, 0 errors
+compiling lin_slave_task.c...
+compiling lin_hal.c...
+compiling adc2.c...
+compiling adc1.c...
+compiling ccu6.c...
+compiling bootrom.c...
+compiling csa.c...
+compiling gpt12e.c...
+compiling bdrv.c...
+compiling int.c...
+compiling pmu.c...
+compiling mon.c...
+compiling port.c...
+compiling lin.c...
+compiling isr.c...
+compiling scu.c...
+assembling startup_tle987x.S...
+compiling system_tle987x.c...
+compiling timer2x.c...
+compiling wdt1.c...
+compiling uart.c...
+compiling tle_device.c...
+linking...
+Program Size: Code=18216 RO-data=7980 RW-data=344 ZI-data=1196  
+FromELF: creating hex file...
+".\Objects\Sensorless_FOC_LIN.axf" - 0 Error(s), 43 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.8.0.pack
+                ARM.CMSIS.5.8.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.5.0
+
+Package Vendor: Infineon
+                https://www.infineon.com/cmsis_packs/TLE987x/Infineon.TLE987x_DFP.1.5.0.pack
+                Infineon.TLE987x_DFP.1.5.0
+                Infineon TLE987x Series Device Support
+   * Component: BF-Stepping Version: 0.0.1
+   * Component: ConfigWizard_v2 Version: 2.1.12
+   * Component: ADC1 Version: 0.2.8
+   * Component: ADC2 Version: 0.2.5
+   * Component: BDRV Version: 0.4.8
+   * Component: BOOTROM Version: 0.3.0
+   * Component: CCU6 Version: 0.3.2
+   * Component: CSA Version: 0.1.7
+   * Component: GPT12E Version: 0.2.0
+   * Component: INT Version: 0.2.2
+   * Component: ISR Version: 0.2.8
+   * Component: LIN Version: 0.1.9
+   * Component: MON Version: 0.1.6
+   * Component: PMU Version: 0.2.0
+   * Component: PORT Version: 0.5.7
+   * Component: SCU Version: 0.5.4
+   * Component: TIMER2x Version: 0.2.1
+   * Component: UART Version: 0.2.2
+   * Component: WDT1 Version: 0.3.2
+   * Component: Startup Version: 1.1.0
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\Device\TLE9877QXA40
+  .\RTE\_TLE9879_EvalKit
+  D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.5.0
+
+   * Component: Infineon::Device:BF-Stepping:0.0.1
+
+   * Component: Infineon::Device:ConfigWizard_v2:2.1.12
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\ccu6_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\lin_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\ssc_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\isr_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\timer2x_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\timer3_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\csa_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\pmu_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\adc2_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\int_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\scu_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\port_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\bdrv_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\gpt12e_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\dma_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\uart_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\bsl_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\mon_defines.h
+      Include file:  Device\SDK\cfgwiz\TLE987x_40\v2\adc1_defines.h
+
+   * Component: Infineon::Device:SDK:ADC1:0.2.8
+      Include file:  Device\SDK\inc\adc1.h
+      Source file:   Device\SDK\src\adc1.c
+
+   * Component: Infineon::Device:SDK:ADC2:0.2.5
+      Include file:  Device\SDK\inc\adc2.h
+      Source file:   Device\SDK\src\adc2.c
+
+   * Component: Infineon::Device:SDK:BDRV:0.4.8
+      Source file:   Device\SDK\src\bdrv.c
+      Include file:  Device\SDK\inc\bdrv.h
+
+   * Component: Infineon::Device:SDK:BOOTROM:0.3.0
+      Source file:   Device\SDK\src\bootrom.c
+      Include file:  Device\SDK\inc\bootrom.h
+
+   * Component: Infineon::Device:SDK:CCU6:0.3.2
+      Include file:  Device\SDK\inc\ccu6.h
+      Source file:   Device\SDK\src\ccu6.c
+
+   * Component: Infineon::Device:SDK:CSA:0.1.7
+      Include file:  Device\SDK\inc\csa.h
+      Source file:   Device\SDK\src\csa.c
+
+   * Component: Infineon::Device:SDK:GPT12E:0.2.0
+      Source file:   Device\SDK\src\gpt12e.c
+      Include file:  Device\SDK\inc\gpt12e.h
+
+   * Component: Infineon::Device:SDK:INT:0.2.2
+      Include file:  Device\SDK\inc\int.h
+      Source file:   Device\SDK\src\int.c
+
+   * Component: Infineon::Device:SDK:ISR:0.2.8
+      Source file:   Device\SDK\src\isr.c
+      Include file:  Device\SDK\inc\isr.h
+
+   * Component: Infineon::Device:SDK:LIN:0.1.9
+      Include file:  Device\SDK\inc\lin.h
+      Source file:   Device\SDK\src\lin.c
+
+   * Component: Infineon::Device:SDK:MON:0.1.6
+      Include file:  Device\SDK\inc\mon.h
+      Source file:   Device\SDK\src\mon.c
+
+   * Component: Infineon::Device:SDK:PMU:0.2.0
+      Include file:  Device\SDK\inc\pmu.h
+      Source file:   Device\SDK\src\pmu.c
+
+   * Component: Infineon::Device:SDK:PORT:0.5.7
+      Include file:  Device\SDK\inc\port.h
+      Source file:   Device\SDK\src\port.c
+
+   * Component: Infineon::Device:SDK:SCU:0.5.4
+      Include file:  Device\SDK\inc\scu.h
+      Source file:   Device\SDK\src\scu.c
+
+   * Component: Infineon::Device:SDK:TIMER2x:0.2.1
+      Source file:   Device\SDK\src\timer2x.c
+      Include file:  Device\SDK\inc\timer2x.h
+
+   * Component: Infineon::Device:SDK:UART:0.2.2
+      Include file:  Device\SDK\inc\uart.h
+      Source file:   Device\SDK\src\uart.c
+
+   * Component: Infineon::Device:SDK:WDT1:0.3.2
+      Include file:  Device\SDK\inc\wdt1.h
+      Source file:   Device\SDK\src\wdt1.c
+
+   * Component: Infineon::Device:Startup:1.1.0
+      Include file:  Device\Include\tle_device.h
+      Include file:  Device\Include\cmsis_misra.h
+      Source file:   Device\Source\ARM\startup_tle987x.S
+      Include file:  Device\Include\system_tle987x.h
+      Include file:  Device\Include\types.h
+      Source file:   Device\Source\tle_device.c
+      Include file:  Device\Include\eval_board.h
+      Include file:  Device\Include\tle987x.h
+      Source file:   Device\SDK\app\main.c
+      Source file:   Device\Source\system_tle987x.c
+      Include file:  Device\Include\tle_variants.h
+      Source file:   Device\Include\sfr_access.h
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>

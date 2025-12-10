@@ -1,0 +1,12 @@
+.\hex\timer2x.o: RTE\Device\TLE9877QXA40\timer2x.c
+.\hex\timer2x.o: RTE\Device\TLE9877QXA40\timer2x.h
+.\hex\timer2x.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\timer2x.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\timer2x.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\timer2x.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\timer2x.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\timer2x.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\timer2x.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\timer2x.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\timer2x.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\hex\timer2x.o: RTE\Device\TLE9877QXA40\timer2x_defines.h

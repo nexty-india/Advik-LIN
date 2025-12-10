@@ -1,0 +1,14 @@
+.\hex\port.o: RTE\Device\TLE9877QXA40\port.c
+.\hex\port.o: RTE\Device\TLE9877QXA40\port.h
+.\hex\port.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\port.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\port.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\port.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\port.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\port.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\port.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\port.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\port.o: RTE\Device\TLE9877QXA40\cmsis_misra.h
+.\hex\port.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\port.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\hex\port.o: RTE\Device\TLE9877QXA40\port_defines.h

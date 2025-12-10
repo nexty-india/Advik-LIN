@@ -1,0 +1,13 @@
+.\hex\adc2.o: RTE\Device\TLE9877QXA40\adc2.c
+.\hex\adc2.o: RTE\Device\TLE9877QXA40\adc2.h
+.\hex\adc2.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\adc2.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\adc2.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\adc2.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\adc2.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\adc2.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\adc2.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\adc2.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\adc2.o: RTE\Device\TLE9877QXA40\adc2_defines.h
+.\hex\adc2.o: RTE\Device\TLE9877QXA40\tle_variants.h
+.\hex\adc2.o: RTE\Device\TLE9877QXA40\sfr_access.h

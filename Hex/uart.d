@@ -1,0 +1,14 @@
+.\hex\uart.o: RTE\Device\TLE9877QXA40\uart.c
+.\hex\uart.o: RTE\Device\TLE9877QXA40\uart.h
+.\hex\uart.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\uart.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\uart.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\uart.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\uart.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\uart.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\uart.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\uart.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\uart.o: RTE\Device\TLE9877QXA40\uart_defines.h
+.\hex\uart.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\hex\uart.o: RTE\Device\TLE9877QXA40\wdt1.h
+.\hex\uart.o: RTE\Device\TLE9877QXA40\scu_defines.h

@@ -1,0 +1,15 @@
+.\hex\int.o: RTE\Device\TLE9877QXA40\int.c
+.\hex\int.o: RTE\Device\TLE9877QXA40\int.h
+.\hex\int.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\int.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\int.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\int.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\int.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\int.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\int.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\int.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\int.o: RTE\Device\TLE9877QXA40\tle_variants.h
+.\hex\int.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\hex\int.o: RTE\Device\TLE9877QXA40\int_defines.h
+.\hex\int.o: RTE\Device\TLE9877QXA40\scu_defines.h
+.\hex\int.o: .\RTE\_TLE9879_EvalKit\RTE_Components.h

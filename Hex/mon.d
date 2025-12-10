@@ -1,0 +1,14 @@
+.\hex\mon.o: RTE\Device\TLE9877QXA40\mon.c
+.\hex\mon.o: RTE\Device\TLE9877QXA40\mon.h
+.\hex\mon.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\mon.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\mon.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\mon.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\mon.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\mon.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\mon.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\mon.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\mon.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\hex\mon.o: RTE\Device\TLE9877QXA40\wdt1.h
+.\hex\mon.o: RTE\Device\TLE9877QXA40\mon_defines.h
+.\hex\mon.o: .\RTE\_TLE9879_EvalKit\RTE_Components.h

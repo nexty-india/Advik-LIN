@@ -1,0 +1,15 @@
+2024/11/28 12:14:49 Started Launch Tool 2.0.6
+2024/11/28 12:14:49 Started as PID 9696
+2024/11/28 12:14:49 Started with arguments []string{"C:\\Infineon\\Tools\\MOTIX-MCU-Config-Wizard\\2.7.4.202406281521\\resources\\launch-tool.exe", "D:\\Rohit_Project\\ADVIK\\Firmware\\TLE9877\\Advik_HW_design\\LIN\\Advik_100W_v5.4_6750RPM_LIN_mapping_CWP_BWP\\RTE\\Device\\TLE9877QXA40\\config.icwp", "-ddevice=TLE9877QXA40"}
+2024/11/28 12:14:49 Started in directory D:\Rohit_Project\ADVIK\Firmware\TLE9877\Advik_HW_design\LIN\Advik_100W_v5.4_6750RPM_LIN_mapping_CWP_BWP
+2024/11/28 12:14:49 Reading tool data
+2024/11/28 12:14:49 Reading "C:\\Infineon\\Tools\\MOTIX-MCU-Config-Wizard\\2.7.4.202406281521\\resources\\tool-details.json"
+2024/11/28 12:14:49 Validating tool data
+2024/11/28 12:14:49 Starting tool &main.Tool{FeatureID:"com.ifx.tb.tool.ifxconfigwizardforembeddedpowerics", Title:"MOTIX� MCU Configuration Wizard", Version:"2.7.4.202406281521", Path:"C:\\Infineon\\Tools\\MOTIX-MCU-Config-Wizard\\2.7.4.202406281521\\/ConfigWizard.exe"}
+2024/11/28 12:14:49 Starting "C:\\Infineon\\Tools\\MOTIX-MCU-Config-Wizard\\2.7.4.202406281521\\/ConfigWizard.exe" with arguments []string{"D:\\Rohit_Project\\ADVIK\\Firmware\\TLE9877\\Advik_HW_design\\LIN\\Advik_100W_v5.4_6750RPM_LIN_mapping_CWP_BWP\\RTE\\Device\\TLE9877QXA40\\config.icwp", "-ddevice=TLE9877QXA40"}
+2024/11/28 12:14:49 Starting "C:\\Infineon\\Tools\\MOTIX-MCU-Config-Wizard\\2.7.4.202406281521\\/ConfigWizard.exe" in directory "C:\\Infineon\\Tools\\MOTIX-MCU-Config-Wizard\\2.7.4.202406281521"
+2024/11/28 12:14:49 Started "C:\\Infineon\\Tools\\MOTIX-MCU-Config-Wizard\\2.7.4.202406281521\\/ConfigWizard.exe" as PID 16488
+2024/11/28 12:14:49 Starting Launcher Service
+2024/11/28 12:14:49 Starting "C:\\Infineon\\LauncherService\\idc-launcher-service.exe" with arguments []string{"-featureid", "com.ifx.tb.tool.ifxconfigwizardforembeddedpowerics:2.7.4.202406281521", "-notification", "-toolbox.service", "checkUpdate com.ifx.tb.tool.ifxconfigwizardforembeddedpowerics"}
+2024/11/28 12:14:49 Starting "C:\\Infineon\\LauncherService\\idc-launcher-service.exe" in directory "C:\\Infineon\\LauncherService"
+2024/11/28 12:14:49 Started "C:\\Infineon\\LauncherService\\idc-launcher-service.exe" as PID 9560

@@ -1,0 +1,12 @@
+.\hex\gpt12e.o: RTE\Device\TLE9877QXA40\gpt12e.c
+.\hex\gpt12e.o: RTE\Device\TLE9877QXA40\gpt12e.h
+.\hex\gpt12e.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\gpt12e.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\gpt12e.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\gpt12e.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\gpt12e.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\gpt12e.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\gpt12e.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\gpt12e.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\gpt12e.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\hex\gpt12e.o: RTE\Device\TLE9877QXA40\gpt12e_defines.h

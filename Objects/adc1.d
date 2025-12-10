@@ -1,0 +1,17 @@
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\adc1.c
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\adc1.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\objects\adc1.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\objects\adc1.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\adc1.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\adc1.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\adc1.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\types.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\adc1_defines.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\adc2.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\adc2_defines.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\tle_variants.h
+.\objects\adc1.o: RTE\Device\TLE9877QXA40\wdt1.h
+.\objects\adc1.o: .\RTE\_TLE9879_EvalKit\RTE_Components.h

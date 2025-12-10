@@ -1,0 +1,12 @@
+.\hex\lin.o: RTE\Device\TLE9877QXA40\lin.c
+.\hex\lin.o: RTE\Device\TLE9877QXA40\lin.h
+.\hex\lin.o: RTE\Device\TLE9877QXA40\tle987x.h
+.\hex\lin.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm3.h
+.\hex\lin.o: D:\Installation\Keil_535\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\hex\lin.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h
+.\hex\lin.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h
+.\hex\lin.o: D:\Installation\Keil_535\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armcc.h
+.\hex\lin.o: RTE\Device\TLE9877QXA40\system_tle987x.h
+.\hex\lin.o: RTE\Device\TLE9877QXA40\types.h
+.\hex\lin.o: RTE\Device\TLE9877QXA40\sfr_access.h
+.\hex\lin.o: RTE\Device\TLE9877QXA40\lin_defines.h

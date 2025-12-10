@@ -1,0 +1,1325 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html><head>
+<title>Static Call Graph - [.\Hex\Advik_150W_v9_1_7300RPM_CWP_BWP_CW.axf]</title></head>
+<body><HR>
+<H1>Static Call Graph for image .\Hex\Advik_150W_v9_1_7300RPM_CWP_BWP_CW.axf</H1><HR>
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060960: Last Updated: Sat Apr 12 11:24:11 2025
+<BR><P>
+<H3>Maximum Stack Usage =        216 bytes + Unknown(Cycles, Untraceable Function Pointers)</H3><H3>
+Call chain for Maximum Stack Depth:</H3>
+vCheck_DriverFault &rArr; Emo_Init &rArr; Emo_lInitFocPar &rArr; __aeabi_dmul &rArr; _double_epilogue &rArr; _double_round
+<P>
+<H3>
+Mutually Recursive functions
+</H3> <LI><a href="#[2a]">SVC_Handler_main</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[2a]">SVC_Handler_main</a><BR>
+ <LI><a href="#[e]">NMI_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[e]">NMI_Handler</a><BR>
+ <LI><a href="#[14]">DebugMon_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[14]">DebugMon_Handler</a><BR>
+ <LI><a href="#[15]">PendSV_Handler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[15]">PendSV_Handler</a><BR>
+ <LI><a href="#[19]">ADC2_IRQHandler</a>&nbsp;&nbsp;&nbsp;&rArr;&nbsp;&nbsp;&nbsp;<a href="#[19]">ADC2_IRQHandler</a><BR>
+</UL>
+<P>
+<H3>
+Function Pointers
+</H3><UL>
+ <LI><a href="#[1a]">ADC1_IRQHandler</a> from isr.o(i.ADC1_IRQHandler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[19]">ADC2_IRQHandler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[25]">BDRV_IRQHandler</a> from isr.o(i.BDRV_IRQHandler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[11]">BusFault_Handler</a> from isr.o(i.BusFault_Handler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[1b]">CCU6SR0_IRQHandler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[1c]">CCU6SR1_IRQHandler</a> from isr.o(i.CCU6SR1_IRQHandler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[1d]">CCU6SR2_IRQHandler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[1e]">CCU6SR3_IRQHandler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[26]">DMA_IRQHandler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[14]">DebugMon_Handler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[23]">EXINT0_IRQHandler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[24]">EXINT1_IRQHandler</a> from isr.o(i.EXINT1_IRQHandler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[17]">GPT1_IRQHandler</a> from isr.o(i.GPT1_IRQHandler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[18]">GPT2_IRQHandler</a> from isr.o(i.GPT2_IRQHandler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[f]">HardFault_Handler</a> from isr.o(i.HardFault_Handler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[10]">MemManage_Handler</a> from isr.o(i.MemManage_Handler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[e]">NMI_Handler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[15]">PendSV_Handler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[d]">Reset_Handler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[1f]">SSC1_IRQHandler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[20]">SSC2_IRQHandler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[13]">SVC_Handler</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[2a]">SVC_Handler_main</a> from startup_tle987x.o(.text) referenced from startup_tle987x.o(.text)
+ <LI><a href="#[16]">SysTick_Handler</a> from isr.o(i.SysTick_Handler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[28]">SystemInit</a> from system_tle987x.o(i.SystemInit) referenced from startup_tle987x.o(.text)
+ <LI><a href="#[21]">UART1_IRQHandler</a> from isr.o(i.UART1_IRQHandler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[22]">UART2_IRQHandler</a> from isr.o(i.UART2_IRQHandler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[12]">UsageFault_Handler</a> from isr.o(i.UsageFault_Handler) referenced from startup_tle987x.o(RESET)
+ <LI><a href="#[29]">__main</a> from entry.o(.ARM.Collect$$$$00000000) referenced from startup_tle987x.o(.text)
+ <LI><a href="#[27]">main</a> from main.o(i.main) referenced from entry9a.o(.ARM.Collect$$$$0000000B)
+ <LI><a href="#[7]">vCheck_DriverFault</a> from diagnostics.o(i.vCheck_DriverFault) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[6]">vCheck_DryRun</a> from diagnostics.o(i.vCheck_DryRun) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[8]">vCheck_UnderSpeed</a> from diagnostics.o(i.vCheck_UnderSpeed) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[5]">vCheck_blocking</a> from diagnostics.o(i.vCheck_blocking) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[9]">vDiagnostic_out</a> from diagnostics.o(i.vDiagnostic_out) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[c]">vMainDerate</a> from statemachine.o(i.vMainDerate) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[a]">vMainRun</a> from statemachine.o(i.vMainRun) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[b]">vMainStandby</a> from statemachine.o(i.vMainStandby) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[2]">vMain_BootloaderMode</a> from statemachine.o(i.vMain_BootloaderMode) referenced 2 times from main.o(.data)
+ <LI><a href="#[0]">vMain_PumpActiveMode</a> from statemachine.o(i.vMain_PumpActiveMode) referenced 2 times from main.o(.data)
+ <LI><a href="#[1]">vMain_Shutdown</a> from statemachine.o(i.vMain_Shutdown) referenced 2 times from main.o(.data)
+ <LI><a href="#[4]">vMain_iCheckBattery</a> from diagnostics.o(i.vMain_iCheckBattery) referenced 2 times from statemachine.o(.data)
+ <LI><a href="#[3]">vMain_iCheckInternal_Temperature</a> from diagnostics.o(i.vMain_iCheckInternal_Temperature) referenced 2 times from statemachine.o(.data)
+</UL>
+<P>
+<H3>
+Global Symbols
+</H3>
+<P><STRONG><a name="[29]"></a>__main</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry.o(.ARM.Collect$$$$00000000))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(.text)
+</UL>
+<P><STRONG><a name="[b4]"></a>_main_stk</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry2.o(.ARM.Collect$$$$00000001))
+
+<P><STRONG><a name="[2b]"></a>_main_scatterload</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry5.o(.ARM.Collect$$$$00000004))
+<BR><BR>[Calls]<UL><LI><a href="#[2c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
+</UL>
+
+<P><STRONG><a name="[3f]"></a>__main_after_scatterload</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry5.o(.ARM.Collect$$$$00000004))
+<BR><BR>[Called By]<UL><LI><a href="#[2c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__scatterload
+</UL>
+
+<P><STRONG><a name="[b5]"></a>_main_clock</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry7b.o(.ARM.Collect$$$$00000008))
+
+<P><STRONG><a name="[b6]"></a>_main_cpp_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry8b.o(.ARM.Collect$$$$0000000A))
+
+<P><STRONG><a name="[b7]"></a>_main_init</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry9a.o(.ARM.Collect$$$$0000000B))
+
+<P><STRONG><a name="[b8]"></a>__rt_lib_shutdown_fini</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry12b.o(.ARM.Collect$$$$0000000E))
+
+<P><STRONG><a name="[b9]"></a>__rt_final_cpp</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry10a.o(.ARM.Collect$$$$0000000F))
+
+<P><STRONG><a name="[ba]"></a>__rt_final_exit</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, entry11a.o(.ARM.Collect$$$$00000011))
+
+<P><STRONG><a name="[d]"></a>Reset_Handler</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[2a]"></a>SVC_Handler_main</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[2a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SVC_Handler_main
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SVC_Handler_main
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(.text)
+</UL>
+<P><STRONG><a name="[e]"></a>NMI_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NMI_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NMI_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[14]"></a>DebugMon_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[14]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DebugMon_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[14]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;DebugMon_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[15]"></a>PendSV_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[15]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PendSV_Handler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[15]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PendSV_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[19]"></a>ADC2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[19]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC2_IRQHandler
+</UL>
+<BR>[Called By]<UL><LI><a href="#[19]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC2_IRQHandler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[1b]"></a>CCU6SR0_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[1d]"></a>CCU6SR2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[1e]"></a>CCU6SR3_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[26]"></a>DMA_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[23]"></a>EXINT0_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[1f]"></a>SSC1_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[20]"></a>SSC2_IRQHandler</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[b3]"></a>abs</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, siabs.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Limitsvektor (via Veneer)
+</UL>
+
+<P><STRONG><a name="[59]"></a>__aeabi_fmul</STRONG> (Thumb, 100 bytes, Stack size 8 bytes, fmul.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = __aeabi_fmul
+</UL>
+<BR>[Called By]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlowSenseRisingEdge_CB
+<LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[2d]"></a>__aeabi_fdiv</STRONG> (Thumb, 124 bytes, Stack size 8 bytes, fdiv.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = __aeabi_fdiv
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_float_round
+</UL>
+<BR>[Called By]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[5d]"></a>__ARM_scalbnf</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, fscalb.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[bb]"></a>scalbnf</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, fscalb.o(.text), UNUSED)
+
+<P><STRONG><a name="[2f]"></a>__aeabi_dadd</STRONG> (Thumb, 322 bytes, Stack size 48 bytes, dadd.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = __aeabi_dadd &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[31]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_lasr
+<LI><a href="#[30]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_llsl
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_round
+<LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_epilogue
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+<LI><a href="#[35]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_drsub
+<LI><a href="#[34]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dsub
+</UL>
+
+<P><STRONG><a name="[34]"></a>__aeabi_dsub</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, dadd.o(.text), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dadd
+</UL>
+
+<P><STRONG><a name="[35]"></a>__aeabi_drsub</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, dadd.o(.text), UNUSED)
+<BR><BR>[Calls]<UL><LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dadd
+</UL>
+
+<P><STRONG><a name="[36]"></a>__aeabi_dmul</STRONG> (Thumb, 228 bytes, Stack size 48 bytes, dmul.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 88<LI>Call Chain = __aeabi_dmul &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_epilogue
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+<LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[37]"></a>__aeabi_ddiv</STRONG> (Thumb, 222 bytes, Stack size 32 bytes, ddiv.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = __aeabi_ddiv &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_round
+</UL>
+<BR>[Called By]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;set_LINframeStatus
+</UL>
+
+<P><STRONG><a name="[5b]"></a>__ARM_scalbn</STRONG> (Thumb, 46 bytes, Stack size 16 bytes, dscalb.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = __ARM_scalbn
+</UL>
+<BR>[Called By]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[bc]"></a>scalbn</STRONG> (Thumb, 0 bytes, Stack size 16 bytes, dscalb.o(.text), UNUSED)
+
+<P><STRONG><a name="[38]"></a>__aeabi_ui2f</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, ffltui.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = __aeabi_ui2f &rArr; _float_epilogue
+</UL>
+<BR>[Calls]<UL><LI><a href="#[39]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_float_epilogue
+</UL>
+<BR>[Called By]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlowSenseRisingEdge_CB
+<LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+<LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[3a]"></a>__aeabi_ui2d</STRONG> (Thumb, 26 bytes, Stack size 16 bytes, dfltui.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = __aeabi_ui2d &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_epilogue
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+<LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;set_LINframeStatus
+</UL>
+
+<P><STRONG><a name="[5e]"></a>__aeabi_f2iz</STRONG> (Thumb, 50 bytes, Stack size 0 bytes, ffixi.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[5c]"></a>__aeabi_f2uiz</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, ffixui.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlowSenseRisingEdge_CB
+<LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;set_LINframeStatus
+</UL>
+
+<P><STRONG><a name="[3b]"></a>__aeabi_d2iz</STRONG> (Thumb, 62 bytes, Stack size 16 bytes, dfixi.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = __aeabi_d2iz
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_llsr
+</UL>
+<BR>[Called By]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[3d]"></a>__aeabi_d2uiz</STRONG> (Thumb, 50 bytes, Stack size 8 bytes, dfixui.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = __aeabi_d2uiz
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_llsr
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+<LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;set_LINframeStatus
+</UL>
+
+<P><STRONG><a name="[5a]"></a>__aeabi_f2d</STRONG> (Thumb, 38 bytes, Stack size 0 bytes, f2d.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[3e]"></a>__aeabi_d2f</STRONG> (Thumb, 56 bytes, Stack size 8 bytes, d2f.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = __aeabi_d2f
+</UL>
+<BR>[Calls]<UL><LI><a href="#[2e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_float_round
+</UL>
+<BR>[Called By]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+
+<P><STRONG><a name="[30]"></a>__aeabi_llsl</STRONG> (Thumb, 30 bytes, Stack size 0 bytes, llshl.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dadd
+<LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_epilogue
+</UL>
+
+<P><STRONG><a name="[bd]"></a>_ll_shift_l</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, llshl.o(.text), UNUSED)
+
+<P><STRONG><a name="[3c]"></a>__aeabi_llsr</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, llushr.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_d2iz
+<LI><a href="#[3d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_d2uiz
+<LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_epilogue
+</UL>
+
+<P><STRONG><a name="[be]"></a>_ll_ushift_r</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, llushr.o(.text), UNUSED)
+
+<P><STRONG><a name="[31]"></a>__aeabi_lasr</STRONG> (Thumb, 36 bytes, Stack size 0 bytes, llsshr.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dadd
+</UL>
+
+<P><STRONG><a name="[bf]"></a>_ll_sshift_r</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, llsshr.o(.text), UNUSED)
+
+<P><STRONG><a name="[c0]"></a>__I$use$fp</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, iusefp.o(.text), UNUSED)
+
+<P><STRONG><a name="[2e]"></a>_float_round</STRONG> (Thumb, 18 bytes, Stack size 0 bytes, fepilogue.o(.text))
+<BR><BR>[Called By]<UL><LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_fdiv
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_d2f
+</UL>
+
+<P><STRONG><a name="[39]"></a>_float_epilogue</STRONG> (Thumb, 92 bytes, Stack size 4 bytes, fepilogue.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 4<LI>Call Chain = _float_epilogue
+</UL>
+<BR>[Called By]<UL><LI><a href="#[38]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ui2f
+</UL>
+
+<P><STRONG><a name="[33]"></a>_double_round</STRONG> (Thumb, 30 bytes, Stack size 8 bytes, depilogue.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = _double_round
+</UL>
+<BR>[Called By]<UL><LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ddiv
+<LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dadd
+<LI><a href="#[32]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_epilogue
+</UL>
+
+<P><STRONG><a name="[32]"></a>_double_epilogue</STRONG> (Thumb, 156 bytes, Stack size 32 bytes, depilogue.o(.text))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[3c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_llsr
+<LI><a href="#[30]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_llsl
+<LI><a href="#[33]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_double_round
+</UL>
+<BR>[Called By]<UL><LI><a href="#[3a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ui2d
+<LI><a href="#[36]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dmul
+<LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dadd
+</UL>
+
+<P><STRONG><a name="[2c]"></a>__scatterload</STRONG> (Thumb, 28 bytes, Stack size 0 bytes, init.o(.text))
+<BR><BR>[Calls]<UL><LI><a href="#[3f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__main_after_scatterload
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_main_scatterload
+</UL>
+
+<P><STRONG><a name="[c1]"></a>__scatterload_rt2</STRONG> (Thumb, 0 bytes, Stack size 0 bytes, init.o(.text), UNUSED)
+
+<P><STRONG><a name="[c2]"></a>__decompress</STRONG> (Thumb, 0 bytes, Stack size unknown bytes, __dczerorl2.o(.text), UNUSED)
+
+<P><STRONG><a name="[c3]"></a>__decompress1</STRONG> (Thumb, 86 bytes, Stack size unknown bytes, __dczerorl2.o(.text), UNUSED)
+
+<P><STRONG><a name="[1a]"></a>ADC1_IRQHandler</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, isr.o(i.ADC1_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = ADC1_IRQHandler &rArr; Emo_HandleAdc1
+</UL>
+<BR>[Calls]<UL><LI><a href="#[40]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleAdc1 (via Veneer)
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[79]"></a>ADC1_Init</STRONG> (Thumb, 110 bytes, Stack size 0 bytes, adc1.o(i.ADC1_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[7a]"></a>ADC2_Init</STRONG> (Thumb, 74 bytes, Stack size 0 bytes, adc2.o(i.ADC2_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[42]"></a>BDRV_Clr_Sts</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, bdrv.o(i.BDRV_Clr_Sts))
+<BR><BR>[Called By]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_ShrtCKT
+<LI><a href="#[41]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag
+<LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DriverFault
+<LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Off_Diagnosis
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag_OpenLoad
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StartMotor
+</UL>
+
+<P><STRONG><a name="[41]"></a>BDRV_Diag</STRONG> (Thumb, 150 bytes, Stack size 32 bytes, irq_handler.o(i.BDRV_Diag))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = BDRV_Diag
+</UL>
+<BR>[Calls]<UL><LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Clr_Sts
+</UL>
+<BR>[Called By]<UL><LI><a href="#[25]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_IRQHandler
+</UL>
+
+<P><STRONG><a name="[43]"></a>BDRV_Diag_OpenLoad</STRONG> (Thumb, 240 bytes, Stack size 48 bytes, bdrv.o(i.BDRV_Diag_OpenLoad))
+<BR><BR>[Stack]<UL><LI>Max Depth = 68<LI>Call Chain = BDRV_Diag_OpenLoad &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Clr_Sts
+<LI><a href="#[47]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Delay_us
+<LI><a href="#[46]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Set_Bridge
+<LI><a href="#[45]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_setDischrgCurrent_mA
+<LI><a href="#[44]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Set_DSM_Threshold
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DriverFault
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[25]"></a>BDRV_IRQHandler</STRONG> (Thumb, 260 bytes, Stack size 16 bytes, isr.o(i.BDRV_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 68<LI>Call Chain = BDRV_IRQHandler &rArr; BDRV_ShrtCKT &rArr; Main_lStopMotor &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_ShrtCKT
+<LI><a href="#[41]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[7b]"></a>BDRV_Init</STRONG> (Thumb, 74 bytes, Stack size 0 bytes, bdrv.o(i.BDRV_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[49]"></a>BDRV_Off_Diagnosis</STRONG> (Thumb, 230 bytes, Stack size 40 bytes, bdrv.o(i.BDRV_Off_Diagnosis))
+<BR><BR>[Stack]<UL><LI>Max Depth = 60<LI>Call Chain = BDRV_Off_Diagnosis &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Clr_Sts
+<LI><a href="#[47]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Delay_us
+<LI><a href="#[46]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Set_Bridge
+<LI><a href="#[45]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_setDischrgCurrent_mA
+<LI><a href="#[44]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Set_DSM_Threshold
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DriverFault
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[46]"></a>BDRV_Set_Bridge</STRONG> (Thumb, 104 bytes, Stack size 20 bytes, bdrv.o(i.BDRV_Set_Bridge))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = BDRV_Set_Bridge
+</UL>
+<BR>[Called By]<UL><LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Off_Diagnosis
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag_OpenLoad
+<LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StopMotor
+<LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StartMotor
+</UL>
+
+<P><STRONG><a name="[44]"></a>BDRV_Set_DSM_Threshold</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, bdrv.o(i.BDRV_Set_DSM_Threshold))
+<BR><BR>[Called By]<UL><LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Off_Diagnosis
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag_OpenLoad
+</UL>
+
+<P><STRONG><a name="[48]"></a>BDRV_ShrtCKT</STRONG> (Thumb, 88 bytes, Stack size 16 bytes, irq_handler.o(i.BDRV_ShrtCKT))
+<BR><BR>[Stack]<UL><LI>Max Depth = 52<LI>Call Chain = BDRV_ShrtCKT &rArr; Main_lStopMotor &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main_lStopMotor
+<LI><a href="#[4b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setPumpState
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setMotorState
+<LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Clr_Sts
+</UL>
+<BR>[Called By]<UL><LI><a href="#[25]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_IRQHandler
+</UL>
+
+<P><STRONG><a name="[45]"></a>BDRV_setDischrgCurrent_mA</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, bdrv.o(i.BDRV_setDischrgCurrent_mA))
+<BR><BR>[Called By]<UL><LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Off_Diagnosis
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag_OpenLoad
+</UL>
+
+<P><STRONG><a name="[11]"></a>BusFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, isr.o(i.BusFault_Handler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[1c]"></a>CCU6SR1_IRQHandler</STRONG> (Thumb, 72 bytes, Stack size 16 bytes, isr.o(i.CCU6SR1_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 124<LI>Call Chain = CCU6SR1_IRQHandler &rArr; Emo_HandleFoc &rArr; Emo_CurrAdc1 &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc (via Veneer)
+<LI><a href="#[4e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleCCU6ShadowTrans (via Veneer)
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[7c]"></a>CCU6_Init</STRONG> (Thumb, 108 bytes, Stack size 0 bytes, ccu6.o(i.CCU6_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[7d]"></a>CSA_Init</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, csa.o(i.CSA_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[47]"></a>Delay_us</STRONG> (Thumb, 92 bytes, Stack size 12 bytes, wdt1.o(i.Delay_us))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = Delay_us
+</UL>
+<BR>[Called By]<UL><LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Off_Diagnosis
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag_OpenLoad
+</UL>
+
+<P><STRONG><a name="[24]"></a>EXINT1_IRQHandler</STRONG> (Thumb, 54 bytes, Stack size 16 bytes, isr.o(i.EXINT1_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = EXINT1_IRQHandler &rArr; FlowSenseRisingEdge_CB &rArr; __aeabi_fmul
+</UL>
+<BR>[Calls]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlowSenseRisingEdge_CB
+<LI><a href="#[4f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlowSenseFallingEdge_CB
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[a3]"></a>Emo_GetSpeed</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, emo.o(i.Emo_GetSpeed))
+<BR><BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[51]"></a>Emo_HandleT2Overflow</STRONG> (Thumb, 470 bytes, Stack size 24 bytes, emo.o(i.Emo_HandleT2Overflow))
+<BR><BR>[Stack]<UL><LI>Max Depth = 60<LI>Call Chain = Emo_HandleT2Overflow &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[54]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Mat_Ramp
+<LI><a href="#[53]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Mat_ExeLp_without_min_max
+<LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StopMotor
+</UL>
+<BR>[Called By]<UL><LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPT1_T2_Handler
+</UL>
+
+<P><STRONG><a name="[55]"></a>Emo_Init</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, emo.o(i.Emo_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = Emo_Init &rArr; Emo_lInitFocPar &rArr; __aeabi_dmul &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[56]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocPar
+</UL>
+<BR>[Called By]<UL><LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DriverFault
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[57]"></a>Emo_StartMotor</STRONG> (Thumb, 70 bytes, Stack size 24 bytes, emo.o(i.Emo_StartMotor))
+<BR><BR>[Stack]<UL><LI>Max Depth = 44<LI>Call Chain = Emo_StartMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Clr_Sts
+<LI><a href="#[46]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Set_Bridge
+<LI><a href="#[58]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lInitFocVar
+</UL>
+<BR>[Called By]<UL><LI><a href="#[a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMainRun
+</UL>
+
+<P><STRONG><a name="[52]"></a>Emo_StopMotor</STRONG> (Thumb, 50 bytes, Stack size 16 bytes, emo.o(i.Emo_StopMotor))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[46]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Set_Bridge
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main_lStopMotor
+<LI><a href="#[1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_Shutdown
+<LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+<LI><a href="#[2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_BootloaderMode
+<LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_CurrAdc1 (via Veneer)
+<LI><a href="#[51]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleT2Overflow
+<LI><a href="#[b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMainStandby
+</UL>
+
+<P><STRONG><a name="[56]"></a>Emo_lInitFocPar</STRONG> (Thumb, 1990 bytes, Stack size 96 bytes, emo.o(i.Emo_lInitFocPar))
+<BR><BR>[Stack]<UL><LI>Max Depth = 184<LI>Call Chain = Emo_lInitFocPar &rArr; __aeabi_dmul &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[38]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ui2f
+<LI><a href="#[59]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_fmul
+<LI><a href="#[5c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_f2uiz
+<LI><a href="#[2d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_fdiv
+<LI><a href="#[5e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_f2iz
+<LI><a href="#[5a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_f2d
+<LI><a href="#[3b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_d2iz
+<LI><a href="#[5d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_scalbnf
+<LI><a href="#[5b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__ARM_scalbn
+<LI><a href="#[3a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ui2d
+<LI><a href="#[36]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dmul
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ddiv
+<LI><a href="#[3d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_d2uiz
+<LI><a href="#[3e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_d2f
+</UL>
+<BR>[Called By]<UL><LI><a href="#[55]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_Init
+</UL>
+
+<P><STRONG><a name="[58]"></a>Emo_lInitFocVar</STRONG> (Thumb, 114 bytes, Stack size 8 bytes, emo.o(i.Emo_lInitFocVar))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = Emo_lInitFocVar
+</UL>
+<BR>[Called By]<UL><LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StartMotor
+</UL>
+
+<P><STRONG><a name="[9f]"></a>Emo_setspeedreferenz</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, emo_speed_api.o(i.Emo_setspeedreferenz))
+<BR><BR>[Called By]<UL><LI><a href="#[a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMainRun
+<LI><a href="#[c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMainDerate
+</UL>
+
+<P><STRONG><a name="[4f]"></a>FlowSenseFallingEdge_CB</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, irq_handler.o(i.FlowSenseFallingEdge_CB))
+<BR><BR>[Called By]<UL><LI><a href="#[24]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EXINT1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[50]"></a>FlowSenseRisingEdge_CB</STRONG> (Thumb, 68 bytes, Stack size 8 bytes, irq_handler.o(i.FlowSenseRisingEdge_CB))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = FlowSenseRisingEdge_CB &rArr; __aeabi_fmul
+</UL>
+<BR>[Calls]<UL><LI><a href="#[5f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setFSensePeriod_us
+<LI><a href="#[38]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ui2f
+<LI><a href="#[59]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_fmul
+<LI><a href="#[5c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_f2uiz
+</UL>
+<BR>[Called By]<UL><LI><a href="#[24]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;EXINT1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[97]"></a>GPIO_init</STRONG> (Thumb, 82 bytes, Stack size 0 bytes, main.o(i.GPIO_init))
+<BR><BR>[Called By]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[7e]"></a>GPT12E_Init</STRONG> (Thumb, 50 bytes, Stack size 0 bytes, gpt12e.o(i.GPT12E_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[17]"></a>GPT1_IRQHandler</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, isr.o(i.GPT1_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 68<LI>Call Chain = GPT1_IRQHandler &rArr; GPT1_T2_Handler &rArr; Emo_HandleT2Overflow &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[60]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPT1_T2_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[60]"></a>GPT1_T2_Handler</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, emo.o(i.GPT1_T2_Handler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 60<LI>Call Chain = GPT1_T2_Handler &rArr; Emo_HandleT2Overflow &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[51]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleT2Overflow
+</UL>
+<BR>[Called By]<UL><LI><a href="#[17]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPT1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[18]"></a>GPT2_IRQHandler</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, isr.o(i.GPT2_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = GPT2_IRQHandler
+</UL>
+<BR>[Calls]<UL><LI><a href="#[61]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Timer5_cmpt_CB
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[62]"></a>GudStartup</STRONG> (Thumb, 106 bytes, Stack size 32 bytes, main.o(i.GudStartup))
+<BR><BR>[Stack]<UL><LI>Max Depth = 64<LI>Call Chain = GudStartup &rArr; ProgramPage
+</UL>
+<BR>[Calls]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WDT1_Service
+<LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProgramPage
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__NVIC_SystemReset
+</UL>
+<BR>[Called By]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[f]"></a>HardFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, isr.o(i.HardFault_Handler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[86]"></a>INT_Init</STRONG> (Thumb, 122 bytes, Stack size 8 bytes, int.o(i.INT_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = INT_Init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[66]"></a>LIN_COM_Handler</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, linmain.o(i.LIN_COM_Handler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = LIN_COM_Handler &rArr; lin_hal_ISR &rArr; l_hal_tx_state_machine
+</UL>
+<BR>[Calls]<UL><LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_ISR
+<LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;get_rdLIN_signalStatus
+</UL>
+<BR>[Called By]<UL><LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UART1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[91]"></a>LIN_Enable_Transceiver</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, linmain.o(i.LIN_Enable_Transceiver))
+<BR><BR>[Called By]<UL><LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_init
+</UL>
+
+<P><STRONG><a name="[7f]"></a>LIN_Init</STRONG> (Thumb, 36 bytes, Stack size 0 bytes, lin.o(i.LIN_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[69]"></a>LIN_LLD_Init</STRONG> (Thumb, 14 bytes, Stack size 0 bytes, linmain.o(i.LIN_LLD_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = LIN_LLD_Init &rArr; l_sys_init &rArr; lin_main_init &rArr; lin_hal_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_sys_init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[6b]"></a>LIN_LLD_Service</STRONG> (Thumb, 252 bytes, Stack size 24 bytes, linmain.o(i.LIN_LLD_Service))
+<BR><BR>[Stack]<UL><LI>Max Depth = 120<LI>Call Chain = LIN_LLD_Service &rArr; l_hal_rx_state_machine &rArr; lin_slave_task_rx_pid &rArr; lin_hal_tx_response
+</UL>
+<BR>[Calls]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_init_uart
+<LI><a href="#[6e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_ifc_read_status
+<LI><a href="#[6d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_hal_txchecksum_calculation
+<LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_hal_rx_state_machine
+</UL>
+<BR>[Called By]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[70]"></a>LIN_Task_250us</STRONG> (Thumb, 50 bytes, Stack size 8 bytes, linmain.o(i.LIN_Task_250us))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = LIN_Task_250us
+</UL>
+<BR>[Calls]<UL><LI><a href="#[67]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;get_rdLIN_signalStatus
+</UL>
+<BR>[Called By]<UL><LI><a href="#[22]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UART2_IRQHandler
+</UL>
+
+<P><STRONG><a name="[80]"></a>MON_Init</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, mon.o(i.MON_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[4a]"></a>Main_lStopMotor</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, statemachine.o(i.Main_lStopMotor))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = Main_lStopMotor &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StopMotor
+</UL>
+<BR>[Called By]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_ShrtCKT
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_iCheckCurrent
+</UL>
+
+<P><STRONG><a name="[98]"></a>ManualIntrptEnable</STRONG> (Thumb, 52 bytes, Stack size 0 bytes, main.o(i.ManualIntrptEnable))
+<BR><BR>[Called By]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[10]"></a>MemManage_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, isr.o(i.MemManage_Handler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[78]"></a>PMU_Init</STRONG> (Thumb, 70 bytes, Stack size 0 bytes, pmu.o(i.PMU_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[a0]"></a>PORT_ChangePin</STRONG> (Thumb, 114 bytes, Stack size 16 bytes, port.o(i.PORT_ChangePin))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = PORT_ChangePin
+</UL>
+<BR>[Called By]<UL><LI><a href="#[2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_BootloaderMode
+</UL>
+
+<P><STRONG><a name="[81]"></a>PORT_Init</STRONG> (Thumb, 58 bytes, Stack size 0 bytes, port.o(i.PORT_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[88]"></a>PWM_Capture</STRONG> (Thumb, 108 bytes, Stack size 12 bytes, irq_handler.o(i.PWM_Capture))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = PWM_Capture
+</UL>
+<BR>[Called By]<UL><LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UART1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[63]"></a>ProgramPage</STRONG> (Thumb, 110 bytes, Stack size 32 bytes, bootrom.o(i.ProgramPage))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = ProgramPage
+</UL>
+<BR>[Calls]<UL><LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WDT1_Service
+<LI><a href="#[71]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WDT1_SOW_Service
+</UL>
+<BR>[Called By]<UL><LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GudStartup
+</UL>
+
+<P><STRONG><a name="[73]"></a>SCU_ClkInit</STRONG> (Thumb, 514 bytes, Stack size 24 bytes, scu.o(i.SCU_ClkInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = SCU_ClkInit
+</UL>
+<BR>[Called By]<UL><LI><a href="#[28]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SystemInit
+</UL>
+
+<P><STRONG><a name="[77]"></a>SCU_Init</STRONG> (Thumb, 52 bytes, Stack size 0 bytes, scu.o(i.SCU_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[16]"></a>SysTick_Handler</STRONG> (Thumb, 16 bytes, Stack size 8 bytes, isr.o(i.SysTick_Handler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = SysTick_Handler
+</UL>
+<BR>[Calls]<UL><LI><a href="#[72]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;System_TICK_ISR
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[74]"></a>SysTick_Init</STRONG> (Thumb, 40 bytes, Stack size 0 bytes, wdt1.o(i.SysTick_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[28]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SystemInit
+</UL>
+
+<P><STRONG><a name="[28]"></a>SystemInit</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, system_tle987x.o(i.SystemInit))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = SystemInit &rArr; SCU_ClkInit
+</UL>
+<BR>[Calls]<UL><LI><a href="#[75]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WDT1_Init
+<LI><a href="#[74]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysTick_Init
+<LI><a href="#[73]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SCU_ClkInit
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(.text)
+</UL>
+<P><STRONG><a name="[72]"></a>System_TICK_ISR</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, irq_handler.o(i.System_TICK_ISR))
+<BR><BR>[Called By]<UL><LI><a href="#[16]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SysTick_Handler
+</UL>
+
+<P><STRONG><a name="[83]"></a>TIMER21_Init</STRONG> (Thumb, 30 bytes, Stack size 0 bytes, timer2x.o(i.TIMER21_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[82]"></a>TIMER2_Init</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, timer2x.o(i.TIMER2_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[76]"></a>TLE_Init</STRONG> (Thumb, 70 bytes, Stack size 8 bytes, tle_device.o(i.TLE_Init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = TLE_Init &rArr; INT_Init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[79]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC1_Init
+<LI><a href="#[77]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SCU_Init
+<LI><a href="#[81]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PORT_Init
+<LI><a href="#[78]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PMU_Init
+<LI><a href="#[80]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;MON_Init
+<LI><a href="#[7f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_Init
+<LI><a href="#[86]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;INT_Init
+<LI><a href="#[7e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPT12E_Init
+<LI><a href="#[7d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CSA_Init
+<LI><a href="#[7c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CCU6_Init
+<LI><a href="#[7b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Init
+<LI><a href="#[7a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC2_Init
+<LI><a href="#[85]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UART2_Init
+<LI><a href="#[84]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UART1_Init
+<LI><a href="#[82]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIMER2_Init
+<LI><a href="#[83]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TIMER21_Init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[87]"></a>Timer2_overflow_IRQ</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, irq_handler.o(i.Timer2_overflow_IRQ))
+<BR><BR>[Called By]<UL><LI><a href="#[21]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;UART1_IRQHandler
+</UL>
+
+<P><STRONG><a name="[61]"></a>Timer5_cmpt_CB</STRONG> (Thumb, 20 bytes, Stack size 0 bytes, irq_handler.o(i.Timer5_cmpt_CB))
+<BR><BR>[Called By]<UL><LI><a href="#[18]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPT2_IRQHandler
+</UL>
+
+<P><STRONG><a name="[21]"></a>UART1_IRQHandler</STRONG> (Thumb, 80 bytes, Stack size 16 bytes, isr.o(i.UART1_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = UART1_IRQHandler &rArr; LIN_COM_Handler &rArr; lin_hal_ISR &rArr; l_hal_tx_state_machine
+</UL>
+<BR>[Calls]<UL><LI><a href="#[87]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Timer2_overflow_IRQ
+<LI><a href="#[88]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PWM_Capture
+<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_COM_Handler
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[84]"></a>UART1_Init</STRONG> (Thumb, 34 bytes, Stack size 0 bytes, uart.o(i.UART1_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[22]"></a>UART2_IRQHandler</STRONG> (Thumb, 30 bytes, Stack size 8 bytes, isr.o(i.UART2_IRQHandler))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = UART2_IRQHandler &rArr; LIN_Task_250us
+</UL>
+<BR>[Calls]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_Task_250us
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[85]"></a>UART2_Init</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, uart.o(i.UART2_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+</UL>
+
+<P><STRONG><a name="[12]"></a>UsageFault_Handler</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, isr.o(i.UsageFault_Handler))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL>
+<P><STRONG><a name="[75]"></a>WDT1_Init</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, wdt1.o(i.WDT1_Init))
+<BR><BR>[Called By]<UL><LI><a href="#[28]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SystemInit
+</UL>
+
+<P><STRONG><a name="[71]"></a>WDT1_SOW_Service</STRONG> (Thumb, 16 bytes, Stack size 0 bytes, wdt1.o(i.WDT1_SOW_Service))
+<BR><BR>[Called By]<UL><LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProgramPage
+</UL>
+
+<P><STRONG><a name="[65]"></a>WDT1_Service</STRONG> (Thumb, 34 bytes, Stack size 0 bytes, wdt1.o(i.WDT1_Service))
+<BR><BR>[Called By]<UL><LI><a href="#[63]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ProgramPage
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GudStartup
+</UL>
+
+<P><STRONG><a name="[c4]"></a>__scatterload_copy</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_copy), UNUSED)
+
+<P><STRONG><a name="[c5]"></a>__scatterload_null</STRONG> (Thumb, 2 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_null), UNUSED)
+
+<P><STRONG><a name="[c6]"></a>__scatterload_zeroinit</STRONG> (Thumb, 14 bytes, Stack size unknown bytes, handlers.o(i.__scatterload_zeroinit), UNUSED)
+
+<P><STRONG><a name="[a8]"></a>cal_RPMfromDutyLINPWM</STRONG> (Thumb, 198 bytes, Stack size 20 bytes, statemachine.o(i.cal_RPMfromDutyLINPWM))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = cal_RPMfromDutyLINPWM
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[a6]"></a>calculate_current</STRONG> (Thumb, 222 bytes, Stack size 20 bytes, statemachine.o(i.calculate_current))
+<BR><BR>[Stack]<UL><LI>Max Depth = 20<LI>Call Chain = calculate_current
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[a4]"></a>findMax</STRONG> (Thumb, 38 bytes, Stack size 12 bytes, main.o(i.findMax))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = findMax
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[a5]"></a>findMinMaxofSpeed</STRONG> (Thumb, 52 bytes, Stack size 12 bytes, statemachine.o(i.findMinMaxofSpeed))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = findMinMaxofSpeed
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[9d]"></a>getActMotorRPM</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, statemachine.o(i.getActMotorRPM))
+<BR><BR>[Called By]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_blocking
+<LI><a href="#[8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_UnderSpeed
+</UL>
+
+<P><STRONG><a name="[9c]"></a>getMotorState</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, statemachine.o(i.getMotorState))
+<BR><BR>[Called By]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_blocking
+<LI><a href="#[8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_UnderSpeed
+<LI><a href="#[6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DryRun
+</UL>
+
+<P><STRONG><a name="[99]"></a>getPumpState</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, statemachine.o(i.getPumpState))
+<BR><BR>[Called By]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[9e]"></a>getRefMotorRPM</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, statemachine.o(i.getRefMotorRPM))
+<BR><BR>[Called By]<UL><LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_blocking
+</UL>
+
+<P><STRONG><a name="[67]"></a>get_rdLIN_signalStatus</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, irq_handler.o(i.get_rdLIN_signalStatus))
+<BR><BR>[Called By]<UL><LI><a href="#[70]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_Task_250us
+<LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_COM_Handler
+</UL>
+
+<P><STRONG><a name="[95]"></a>l_Update_Frame_Flags</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, genlinconfig.o(i.l_Update_Frame_Flags))
+<BR><BR>[Called By]<UL><LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_slave_task_rx_data
+</UL>
+
+<P><STRONG><a name="[6c]"></a>l_hal_rx_state_machine</STRONG> (Thumb, 314 bytes, Stack size 40 bytes, lin_hal.o(i.l_hal_rx_state_machine))
+<BR><BR>[Stack]<UL><LI>Max Depth = 96<LI>Call Chain = l_hal_rx_state_machine &rArr; lin_slave_task_rx_pid &rArr; lin_hal_tx_response
+</UL>
+<BR>[Calls]<UL><LI><a href="#[8b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_slave_task_tx_data
+<LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_slave_task_rx_pid
+<LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_slave_task_rx_data
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_LLD_Service
+</UL>
+
+<P><STRONG><a name="[8c]"></a>l_hal_tx_state_machine</STRONG> (Thumb, 62 bytes, Stack size 8 bytes, lin_hal.o(i.l_hal_tx_state_machine))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = l_hal_tx_state_machine
+</UL>
+<BR>[Calls]<UL><LI><a href="#[8d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_tx_checksum
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_tx_byte
+</UL>
+<BR>[Called By]<UL><LI><a href="#[68]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_ISR
+</UL>
+
+<P><STRONG><a name="[6d]"></a>l_hal_txchecksum_calculation</STRONG> (Thumb, 46 bytes, Stack size 0 bytes, lin_hal.o(i.l_hal_txchecksum_calculation))
+<BR><BR>[Called By]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_LLD_Service
+</UL>
+
+<P><STRONG><a name="[6e]"></a>l_ifc_read_status</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, lin_driver_api.o(i.l_ifc_read_status))
+<BR><BR>[Called By]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_LLD_Service
+</UL>
+
+<P><STRONG><a name="[6a]"></a>l_sys_init</STRONG> (Thumb, 10 bytes, Stack size 8 bytes, lin_driver_api.o(i.l_sys_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = l_sys_init &rArr; lin_main_init &rArr; lin_hal_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_main_init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_LLD_Init
+</UL>
+
+<P><STRONG><a name="[93]"></a>l_sys_irq_disable</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, linmain.o(i.l_sys_irq_disable))
+<BR><BR>[Called By]<UL><LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_slave_task_rx_data
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_tx_response
+</UL>
+
+<P><STRONG><a name="[94]"></a>l_sys_irq_restore</STRONG> (Thumb, 2 bytes, Stack size 0 bytes, linmain.o(i.l_sys_irq_restore))
+<BR><BR>[Called By]<UL><LI><a href="#[8a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_slave_task_rx_data
+<LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_tx_response
+</UL>
+
+<P><STRONG><a name="[68]"></a>lin_hal_ISR</STRONG> (Thumb, 234 bytes, Stack size 24 bytes, lin_hal.o(i.lin_hal_ISR))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = lin_hal_ISR &rArr; l_hal_tx_state_machine
+</UL>
+<BR>[Calls]<UL><LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_hal_tx_state_machine
+</UL>
+<BR>[Called By]<UL><LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_COM_Handler
+</UL>
+
+<P><STRONG><a name="[90]"></a>lin_hal_init</STRONG> (Thumb, 26 bytes, Stack size 8 bytes, lin_hal.o(i.lin_hal_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = lin_hal_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_init_uart
+<LI><a href="#[91]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_Enable_Transceiver
+</UL>
+<BR>[Called By]<UL><LI><a href="#[8f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_main_init
+</UL>
+
+<P><STRONG><a name="[6f]"></a>lin_hal_init_uart</STRONG> (Thumb, 166 bytes, Stack size 0 bytes, lin_hal.o(i.lin_hal_init_uart))
+<BR><BR>[Called By]<UL><LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_LLD_Service
+<LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_init
+</UL>
+
+<P><STRONG><a name="[96]"></a>lin_hal_rx_response</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, lin_hal.o(i.lin_hal_rx_response))
+<BR><BR>[Called By]<UL><LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_slave_task_rx_pid
+</UL>
+
+<P><STRONG><a name="[8e]"></a>lin_hal_tx_byte</STRONG> (Thumb, 44 bytes, Stack size 0 bytes, lin_hal.o(i.lin_hal_tx_byte))
+<BR><BR>[Called By]<UL><LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_tx_response
+<LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_hal_tx_state_machine
+</UL>
+
+<P><STRONG><a name="[8d]"></a>lin_hal_tx_checksum</STRONG> (Thumb, 34 bytes, Stack size 0 bytes, lin_hal.o(i.lin_hal_tx_checksum))
+<BR><BR>[Called By]<UL><LI><a href="#[8c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_hal_tx_state_machine
+</UL>
+
+<P><STRONG><a name="[92]"></a>lin_hal_tx_response</STRONG> (Thumb, 144 bytes, Stack size 32 bytes, lin_hal.o(i.lin_hal_tx_response))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = lin_hal_tx_response
+</UL>
+<BR>[Calls]<UL><LI><a href="#[94]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_sys_irq_restore
+<LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_sys_irq_disable
+<LI><a href="#[8e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_tx_byte
+</UL>
+<BR>[Called By]<UL><LI><a href="#[89]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_slave_task_rx_pid
+</UL>
+
+<P><STRONG><a name="[8f]"></a>lin_main_init</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, lin_main.o(i.lin_main_init))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = lin_main_init &rArr; lin_hal_init
+</UL>
+<BR>[Calls]<UL><LI><a href="#[90]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_init
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_sys_init
+</UL>
+
+<P><STRONG><a name="[8a]"></a>lin_slave_task_rx_data</STRONG> (Thumb, 114 bytes, Stack size 16 bytes, lin_slave_task.o(i.lin_slave_task_rx_data))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = lin_slave_task_rx_data
+</UL>
+<BR>[Calls]<UL><LI><a href="#[94]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_sys_irq_restore
+<LI><a href="#[93]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_sys_irq_disable
+<LI><a href="#[95]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_Update_Frame_Flags
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_hal_rx_state_machine
+</UL>
+
+<P><STRONG><a name="[89]"></a>lin_slave_task_rx_pid</STRONG> (Thumb, 172 bytes, Stack size 24 bytes, lin_slave_task.o(i.lin_slave_task_rx_pid))
+<BR><BR>[Stack]<UL><LI>Max Depth = 56<LI>Call Chain = lin_slave_task_rx_pid &rArr; lin_hal_tx_response
+</UL>
+<BR>[Calls]<UL><LI><a href="#[92]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_tx_response
+<LI><a href="#[96]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;lin_hal_rx_response
+</UL>
+<BR>[Called By]<UL><LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_hal_rx_state_machine
+</UL>
+
+<P><STRONG><a name="[8b]"></a>lin_slave_task_tx_data</STRONG> (Thumb, 78 bytes, Stack size 0 bytes, lin_slave_task.o(i.lin_slave_task_tx_data))
+<BR><BR>[Called By]<UL><LI><a href="#[6c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;l_hal_rx_state_machine
+</UL>
+
+<P><STRONG><a name="[27]"></a>main</STRONG> (Thumb, 198 bytes, Stack size 0 bytes, main.o(i.main))
+<BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = main &rArr; Emo_Init &rArr; Emo_lInitFocPar &rArr; __aeabi_dmul &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setPumpState
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setMotorState
+<LI><a href="#[99]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;getPumpState
+<LI><a href="#[65]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;WDT1_Service
+<LI><a href="#[76]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;TLE_Init
+<LI><a href="#[55]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_Init
+<LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Off_Diagnosis
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag_OpenLoad
+<LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Clr_Sts
+<LI><a href="#[98]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ManualIntrptEnable
+<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GudStartup
+<LI><a href="#[97]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GPIO_init
+<LI><a href="#[64]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__NVIC_SystemReset
+<LI><a href="#[6b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_LLD_Service
+<LI><a href="#[69]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;LIN_LLD_Init
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> entry9a.o(.ARM.Collect$$$$0000000B)
+</UL>
+<P><STRONG><a name="[5f]"></a>setFSensePeriod_us</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, statemachine.o(i.setFSensePeriod_us))
+<BR><BR>[Called By]<UL><LI><a href="#[50]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;FlowSenseRisingEdge_CB
+</UL>
+
+<P><STRONG><a name="[4c]"></a>setMotorState</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, statemachine.o(i.setMotorState))
+<BR><BR>[Called By]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_ShrtCKT
+<LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_iCheckInternal_Temperature
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_iCheckCurrent
+<LI><a href="#[4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_iCheckBattery
+<LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_blocking
+<LI><a href="#[6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DryRun
+<LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DriverFault
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[4b]"></a>setPumpState</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, statemachine.o(i.setPumpState))
+<BR><BR>[Called By]<UL><LI><a href="#[48]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_ShrtCKT
+<LI><a href="#[7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DriverFault
+<LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+</UL>
+
+<P><STRONG><a name="[9b]"></a>setRefMotorRPM</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, statemachine.o(i.setRefMotorRPM))
+<BR><BR>[Called By]<UL><LI><a href="#[3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_iCheckInternal_Temperature
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_iCheckCurrent
+<LI><a href="#[5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_blocking
+<LI><a href="#[6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vCheck_DryRun
+</UL>
+
+<P><STRONG><a name="[a7]"></a>setSpeedInfoPercent</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, statemachine.o(i.setSpeedInfoPercent))
+<BR><BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[9a]"></a>set_LINframeStatus</STRONG> (Thumb, 196 bytes, Stack size 16 bytes, statemachine.o(i.set_LINframeStatus))
+<BR><BR>[Stack]<UL><LI>Max Depth = 72<LI>Call Chain = set_LINframeStatus &rArr; __aeabi_ui2d &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[5c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_f2uiz
+<LI><a href="#[3a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ui2d
+<LI><a href="#[37]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ddiv
+<LI><a href="#[3d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_d2uiz
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[a1]"></a>set_rdPWM_signalStatus</STRONG> (Thumb, 6 bytes, Stack size 0 bytes, irq_handler.o(i.set_rdPWM_signalStatus))
+<BR><BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[7]"></a>vCheck_DriverFault</STRONG> (Thumb, 186 bytes, Stack size 24 bytes, diagnostics.o(i.vCheck_DriverFault))
+<BR><BR>[Stack]<UL><LI>Max Depth = 216<LI>Call Chain = vCheck_DriverFault &rArr; Emo_Init &rArr; Emo_lInitFocPar &rArr; __aeabi_dmul &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setPumpState
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setMotorState
+<LI><a href="#[55]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_Init
+<LI><a href="#[49]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Off_Diagnosis
+<LI><a href="#[43]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Diag_OpenLoad
+<LI><a href="#[42]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;BDRV_Clr_Sts
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[6]"></a>vCheck_DryRun</STRONG> (Thumb, 256 bytes, Stack size 24 bytes, diagnostics.o(i.vCheck_DryRun))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = vCheck_DryRun
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setRefMotorRPM
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;getMotorState
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setMotorState
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[8]"></a>vCheck_UnderSpeed</STRONG> (Thumb, 160 bytes, Stack size 32 bytes, diagnostics.o(i.vCheck_UnderSpeed))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = vCheck_UnderSpeed
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;getMotorState
+<LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;getActMotorRPM
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[5]"></a>vCheck_blocking</STRONG> (Thumb, 328 bytes, Stack size 32 bytes, diagnostics.o(i.vCheck_blocking))
+<BR><BR>[Stack]<UL><LI>Max Depth = 32<LI>Call Chain = vCheck_blocking
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setRefMotorRPM
+<LI><a href="#[9e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;getRefMotorRPM
+<LI><a href="#[9c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;getMotorState
+<LI><a href="#[9d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;getActMotorRPM
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setMotorState
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[9]"></a>vDiagnostic_out</STRONG> (Thumb, 70 bytes, Stack size 8 bytes, diagnostics.o(i.vDiagnostic_out))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = vDiagnostic_out
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[c]"></a>vMainDerate</STRONG> (Thumb, 8 bytes, Stack size 0 bytes, statemachine.o(i.vMainDerate))
+<BR><BR>[Calls]<UL><LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_setspeedreferenz
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[a]"></a>vMainRun</STRONG> (Thumb, 22 bytes, Stack size 8 bytes, statemachine.o(i.vMainRun))
+<BR><BR>[Stack]<UL><LI>Max Depth = 52<LI>Call Chain = vMainRun &rArr; Emo_StartMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_setspeedreferenz
+<LI><a href="#[57]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StartMotor
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[b]"></a>vMainStandby</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, statemachine.o(i.vMainStandby))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = vMainStandby &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StopMotor
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[2]"></a>vMain_BootloaderMode</STRONG> (Thumb, 96 bytes, Stack size 16 bytes, statemachine.o(i.vMain_BootloaderMode))
+<BR><BR>[Stack]<UL><LI>Max Depth = 52<LI>Call Chain = vMain_BootloaderMode &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[a0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;PORT_ChangePin
+<LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StopMotor
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> main.o(.data)
+</UL>
+<P><STRONG><a name="[0]"></a>vMain_PumpActiveMode</STRONG> (Thumb, 486 bytes, Stack size 32 bytes, statemachine.o(i.vMain_PumpActiveMode))
+<BR><BR>[Stack]<UL><LI>Max Depth = 120<LI>Call Chain = vMain_PumpActiveMode &rArr; __aeabi_dmul &rArr; _double_epilogue &rArr; _double_round
+</UL>
+<BR>[Calls]<UL><LI><a href="#[38]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ui2f
+<LI><a href="#[a1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;set_rdPWM_signalStatus
+<LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_iCheckCurrent
+<LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;findMax
+<LI><a href="#[3a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_ui2d
+<LI><a href="#[36]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dmul
+<LI><a href="#[2f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_dadd
+<LI><a href="#[3d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;__aeabi_d2uiz
+<LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StopMotor
+<LI><a href="#[a3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_GetSpeed
+<LI><a href="#[9a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;set_LINframeStatus
+<LI><a href="#[a7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setSpeedInfoPercent
+<LI><a href="#[a5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;findMinMaxofSpeed
+<LI><a href="#[a6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;calculate_current
+<LI><a href="#[a8]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;cal_RPMfromDutyLINPWM
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> main.o(.data)
+</UL>
+<P><STRONG><a name="[1]"></a>vMain_Shutdown</STRONG> (Thumb, 4 bytes, Stack size 0 bytes, statemachine.o(i.vMain_Shutdown))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = vMain_Shutdown &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StopMotor
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> main.o(.data)
+</UL>
+<P><STRONG><a name="[4]"></a>vMain_iCheckBattery</STRONG> (Thumb, 254 bytes, Stack size 24 bytes, diagnostics.o(i.vMain_iCheckBattery))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = vMain_iCheckBattery
+</UL>
+<BR>[Calls]<UL><LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setMotorState
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[a2]"></a>vMain_iCheckCurrent</STRONG> (Thumb, 236 bytes, Stack size 24 bytes, diagnostics.o(i.vMain_iCheckCurrent))
+<BR><BR>[Stack]<UL><LI>Max Depth = 60<LI>Call Chain = vMain_iCheckCurrent &rArr; Main_lStopMotor &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setRefMotorRPM
+<LI><a href="#[4a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Main_lStopMotor
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setMotorState
+</UL>
+<BR>[Called By]<UL><LI><a href="#[0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;vMain_PumpActiveMode
+</UL>
+
+<P><STRONG><a name="[3]"></a>vMain_iCheckInternal_Temperature</STRONG> (Thumb, 334 bytes, Stack size 24 bytes, diagnostics.o(i.vMain_iCheckInternal_Temperature))
+<BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = vMain_iCheckInternal_Temperature
+</UL>
+<BR>[Calls]<UL><LI><a href="#[9b]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setRefMotorRPM
+<LI><a href="#[4c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;setMotorState
+</UL>
+<BR>[Address Reference Count : 1]<UL><LI> statemachine.o(.data)
+</UL>
+<P><STRONG><a name="[a9]"></a>Emo_CurrAdc1</STRONG> (Thumb, 140 bytes, Stack size 16 bytes, emo_ram.o(i.Emo_CurrAdc1))
+<BR><BR>[Stack]<UL><LI>Max Depth = 52<LI>Call Chain = Emo_CurrAdc1 &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[aa]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;add_to_buffer
+<LI><a href="#[ab]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ZeroCrossReading
+<LI><a href="#[52]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_StopMotor (via Veneer)
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc
+</UL>
+
+<P><STRONG><a name="[40]"></a>Emo_HandleAdc1</STRONG> (Thumb, 86 bytes, Stack size 12 bytes, emo_ram.o(i.Emo_HandleAdc1))
+<BR><BR>[Stack]<UL><LI>Max Depth = 12<LI>Call Chain = Emo_HandleAdc1
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1a]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ADC1_IRQHandler (via Veneer)
+</UL>
+
+<P><STRONG><a name="[4e]"></a>Emo_HandleCCU6ShadowTrans</STRONG> (Thumb, 108 bytes, Stack size 16 bytes, emo_ram.o(i.Emo_HandleCCU6ShadowTrans))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = Emo_HandleCCU6ShadowTrans
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CCU6SR1_IRQHandler (via Veneer)
+</UL>
+
+<P><STRONG><a name="[4d]"></a>Emo_HandleFoc</STRONG> (Thumb, 840 bytes, Stack size 56 bytes, emo_ram.o(i.Emo_HandleFoc))
+<BR><BR>[Stack]<UL><LI>Max Depth = 108<LI>Call Chain = Emo_HandleFoc &rArr; Emo_CurrAdc1 &rArr; Emo_StopMotor &rArr; BDRV_Set_Bridge
+</UL>
+<BR>[Calls]<UL><LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_CurrAdc1
+<LI><a href="#[af]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Mat_ExePi
+<LI><a href="#[ad]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Mat_ExeLp_without_min_max
+<LI><a href="#[b1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Mat_CalcAngleAmp
+<LI><a href="#[b0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Limitsvektor
+<LI><a href="#[b2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lExeSvm
+<LI><a href="#[ac]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lEstFlux
+<LI><a href="#[ae]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_FluxAnglePll
+</UL>
+<BR>[Called By]<UL><LI><a href="#[1c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;CCU6SR1_IRQHandler (via Veneer)
+</UL>
+
+<P><STRONG><a name="[ab]"></a>ZeroCrossReading</STRONG> (Thumb, 36 bytes, Stack size 0 bytes, emo_ram.o(i.ZeroCrossReading))
+<BR><BR>[Called By]<UL><LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_CurrAdc1
+</UL>
+
+<P><STRONG><a name="[aa]"></a>add_to_buffer</STRONG> (Thumb, 42 bytes, Stack size 0 bytes, emo_ram.o(i.add_to_buffer))
+<BR><BR>[Called By]<UL><LI><a href="#[a9]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_CurrAdc1
+</UL>
+<P>
+<H3>
+Local Symbols
+</H3>
+<P><STRONG><a name="[64]"></a>__NVIC_SystemReset</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, main.o(i.__NVIC_SystemReset))
+<BR><BR>[Called By]<UL><LI><a href="#[27]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
+<LI><a href="#[62]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;GudStartup
+</UL>
+
+<P><STRONG><a name="[53]"></a>Mat_ExeLp_without_min_max</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, emo.o(i.Mat_ExeLp_without_min_max))
+<BR><BR>[Called By]<UL><LI><a href="#[51]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleT2Overflow
+</UL>
+
+<P><STRONG><a name="[54]"></a>Mat_Ramp</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, emo.o(i.Mat_Ramp))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = Mat_Ramp
+</UL>
+<BR>[Called By]<UL><LI><a href="#[51]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleT2Overflow
+</UL>
+
+<P><STRONG><a name="[ae]"></a>Emo_FluxAnglePll</STRONG> (Thumb, 40 bytes, Stack size 8 bytes, emo_ram.o(i.Emo_FluxAnglePll))
+<BR><BR>[Stack]<UL><LI>Max Depth = 8<LI>Call Chain = Emo_FluxAnglePll
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc
+</UL>
+
+<P><STRONG><a name="[ac]"></a>Emo_lEstFlux</STRONG> (Thumb, 210 bytes, Stack size 24 bytes, emo_ram.o(i.Emo_lEstFlux))
+<BR><BR>[Stack]<UL><LI>Max Depth = 40<LI>Call Chain = Emo_lEstFlux &rArr; Mat_CalcAngleAmp
+</UL>
+<BR>[Calls]<UL><LI><a href="#[ad]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Mat_ExeLp_without_min_max
+<LI><a href="#[b1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Mat_CalcAngleAmp
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc
+</UL>
+
+<P><STRONG><a name="[b2]"></a>Emo_lExeSvm</STRONG> (Thumb, 1036 bytes, Stack size 36 bytes, emo_ram.o(i.Emo_lExeSvm))
+<BR><BR>[Stack]<UL><LI>Max Depth = 36<LI>Call Chain = Emo_lExeSvm
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc
+</UL>
+
+<P><STRONG><a name="[b0]"></a>Limitsvektor</STRONG> (Thumb, 154 bytes, Stack size 16 bytes, emo_ram.o(i.Limitsvektor))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = Limitsvektor
+</UL>
+<BR>[Calls]<UL><LI><a href="#[b3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;abs (via Veneer)
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc
+</UL>
+
+<P><STRONG><a name="[b1]"></a>Mat_CalcAngleAmp</STRONG> (Thumb, 134 bytes, Stack size 16 bytes, emo_ram.o(i.Mat_CalcAngleAmp))
+<BR><BR>[Stack]<UL><LI>Max Depth = 16<LI>Call Chain = Mat_CalcAngleAmp
+</UL>
+<BR>[Called By]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc
+<LI><a href="#[ac]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lEstFlux
+</UL>
+
+<P><STRONG><a name="[ad]"></a>Mat_ExeLp_without_min_max</STRONG> (Thumb, 32 bytes, Stack size 0 bytes, emo_ram.o(i.Mat_ExeLp_without_min_max))
+<BR><BR>[Called By]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc
+<LI><a href="#[ac]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_lEstFlux
+</UL>
+
+<P><STRONG><a name="[af]"></a>Mat_ExePi</STRONG> (Thumb, 76 bytes, Stack size 0 bytes, emo_ram.o(i.Mat_ExePi))
+<BR><BR>[Called By]<UL><LI><a href="#[4d]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;Emo_HandleFoc
+</UL>
+
+<P><STRONG><a name="[13]"></a>SVC_Handler</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, startup_tle987x.o(.text))
+<BR>[Address Reference Count : 1]<UL><LI> startup_tle987x.o(RESET)
+</UL><P>
+<H3>
+Undefined Global Symbols
+</H3><HR></body></html>
